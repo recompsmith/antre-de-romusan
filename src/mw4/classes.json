@@ -1,6 +1,6 @@
 {
  "source": "https://wzstats.gg/fr/mw4/meta",
- "maj": "2026-11-13",
+ "maj": "2026-11-20",
  "armes": [
   {
    "id": "cronen-osprey-mw4",
@@ -1413,12 +1413,12 @@
       },
       {
        "slot": "ammunition",
-       "nom": "5.56 NATO FRANGIBLE",
+       "nom": "MUNITIONS DÉCHIRANTES 5,56 OTAN",
        "niv": 8
       },
       {
        "slot": "stock",
-       "nom": "FR4 RETRACTABLE STOCK",
+       "nom": "CROSSE RÉTRACTABLE FR4",
        "niv": 4
       },
       {
@@ -1433,28 +1433,28 @@
      "acc": [
       {
        "slot": "optic",
-       "nom": "SZ PRIMA-4 DOT",
-       "niv": 37
+       "nom": "SZ PRIMA-4 POINT ROUGE",
+       "niv": 38
       },
       {
        "slot": "barrel",
-       "nom": "HAN 86 SILENCED 413MM",
-       "niv": 54
+       "nom": "HAN 86 SILENCIEUX 413 MM",
+       "niv": 55
       },
       {
        "slot": "underbarrel",
-       "nom": "FSS TAC90 GRIP",
-       "niv": 53
+       "nom": "POIGNÉE FSS TAC90",
+       "niv": 54
       },
       {
        "slot": "stock",
        "nom": "MEIKO L9P-FOLD",
-       "niv": 44
+       "niv": 45
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 45
+       "niv": 46
       }
      ]
     }
@@ -1927,12 +1927,12 @@
       },
       {
        "slot": "barrel",
-       "nom": "TV ICARUS 50 24.5\"",
+       "nom": "TV ICARUS 50 24,5\"",
        "niv": 61
       },
       {
        "slot": "rearGrip",
-       "nom": "GL ZERO DROP 6",
+       "nom": "GL ZERO DROP 6",
        "niv": 66
       },
       {
