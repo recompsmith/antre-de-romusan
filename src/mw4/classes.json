@@ -1,6 +1,6 @@
 {
  "source": "https://wzstats.gg/fr/mw4/meta",
- "maj": "2026-11-20",
+ "maj": "2026-11-23",
  "armes": [
   {
    "id": "cronen-osprey-mw4",
@@ -169,82 +169,11 @@
    ]
   },
   {
-   "id": "hyeon-burst-mw4",
-   "nom": "HYEON BURST",
-   "cat": "ASSAULT_RIFLE",
-   "tier": "META",
-   "rang": 3,
-   "lien": "https://wzstats.gg/fr/best-loadouts/hyeon-burst-mw4",
-   "builds": [
-    {
-     "style": "APEX",
-     "apex": "HYEON HYPER RAFALE",
-     "acc": [
-      {
-       "slot": "muzzle",
-       "nom": "FSS IS40",
-       "niv": 20
-      },
-      {
-       "slot": "barrel",
-       "nom": "MUGI INGOEM 558.8MM",
-       "niv": 46
-      },
-      {
-       "slot": "underbarrel",
-       "nom": "POIGNÉE FSS TAC90",
-       "niv": 41
-      },
-      {
-       "slot": "stock",
-       "nom": "SABOT DE CROSSE HVY-80",
-       "niv": 5
-      },
-      {
-       "slot": "laser",
-       "nom": "SZ GEN.6 PEQ",
-       "niv": 4
-      }
-     ]
-    },
-    {
-     "style": "BURST",
-     "acc": [
-      {
-       "slot": "muzzle",
-       "nom": "ZLR REVERB90",
-       "niv": 19
-      },
-      {
-       "slot": "barrel",
-       "nom": "MUGI INGOEM 558.8MM",
-       "niv": 46
-      },
-      {
-       "slot": "underbarrel",
-       "nom": "POIGNÉE FSS TAC90",
-       "niv": 41
-      },
-      {
-       "slot": "rearGrip",
-       "nom": "HYN-MEIPEUL",
-       "niv": 8
-      },
-      {
-       "slot": "laser",
-       "nom": "SA LAZ-500",
-       "niv": 51
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "iso-nightshade-mw4",
    "nom": "ISO NIGHTSHADE",
    "cat": "SMG",
    "tier": "META",
-   "rang": 4,
+   "rang": 3,
    "lien": "https://wzstats.gg/fr/best-loadouts/iso-nightshade-mw4",
    "builds": [
     {
@@ -374,7 +303,7 @@
    "nom": "M4",
    "cat": "ASSAULT_RIFLE",
    "tier": "META",
-   "rang": 5,
+   "rang": 4,
    "lien": "https://wzstats.gg/fr/best-loadouts/m4-mw4",
    "builds": [
     {
@@ -535,7 +464,7 @@
    "nom": "MOSIN-NAGANT",
    "cat": "MARKSMAN_RIFLE",
    "tier": "META",
-   "rang": 6,
+   "rang": 5,
    "lien": "https://wzstats.gg/fr/best-loadouts/mosin-nagant-mw4",
    "builds": [
     {
@@ -570,7 +499,7 @@
    "nom": "KG-7 VULCAN",
    "cat": "SNIPER_RIFLE",
    "tier": "META",
-   "rang": 7,
+   "rang": 6,
    "lien": "https://wzstats.gg/fr/best-loadouts/kg-7-vulcan-mw4",
    "builds": [
     {
@@ -621,11 +550,82 @@
    ]
   },
   {
+   "id": "hyeon-burst-mw4",
+   "nom": "HYEON BURST",
+   "cat": "ASSAULT_RIFLE",
+   "tier": "A",
+   "rang": 1,
+   "lien": "https://wzstats.gg/fr/best-loadouts/hyeon-burst-mw4",
+   "builds": [
+    {
+     "style": "APEX",
+     "apex": "HYEON HYPER RAFALE",
+     "acc": [
+      {
+       "slot": "muzzle",
+       "nom": "FSS IS40",
+       "niv": 20
+      },
+      {
+       "slot": "barrel",
+       "nom": "MUGI INGOEM 559 MM",
+       "niv": 45
+      },
+      {
+       "slot": "underbarrel",
+       "nom": "POIGNÉE FSS TAC90",
+       "niv": 40
+      },
+      {
+       "slot": "stock",
+       "nom": "SABOT DE CROSSE HVY-80",
+       "niv": 4
+      },
+      {
+       "slot": "laser",
+       "nom": "SZ GEN.6 PEQ",
+       "niv": 3
+      }
+     ]
+    },
+    {
+     "style": "BURST",
+     "acc": [
+      {
+       "slot": "muzzle",
+       "nom": "ZLR REVERB90",
+       "niv": 19
+      },
+      {
+       "slot": "barrel",
+       "nom": "MUGI INGOEM 559 MM",
+       "niv": 45
+      },
+      {
+       "slot": "underbarrel",
+       "nom": "POIGNÉE FSS TAC90",
+       "niv": 40
+      },
+      {
+       "slot": "rearGrip",
+       "nom": "HYN-MEIPEUL",
+       "niv": 7
+      },
+      {
+       "slot": "laser",
+       "nom": "SA LAZ-500",
+       "niv": 51
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "vel-46-mw4",
    "nom": "VEL 46",
    "cat": "SMG",
    "tier": "A",
-   "rang": 1,
+   "rang": 2,
    "lien": "https://wzstats.gg/fr/best-loadouts/vel-46-mw4",
    "builds": [
     {
@@ -756,7 +756,7 @@
    "nom": "KASTOV 762",
    "cat": "ASSAULT_RIFLE",
    "tier": "A",
-   "rang": 2,
+   "rang": 3,
    "lien": "https://wzstats.gg/fr/best-loadouts/kastov-762-mw4",
    "builds": [
     {
@@ -857,7 +857,7 @@
    "nom": "PATRIOT XMR",
    "cat": "ASSAULT_RIFLE",
    "tier": "A",
-   "rang": 3,
+   "rang": 4,
    "lien": "https://wzstats.gg/fr/best-loadouts/patriot-xmr-mw4",
    "builds": [
     {
@@ -866,22 +866,22 @@
       {
        "slot": "muzzle",
        "nom": "MEIKO 30CAL-SP",
-       "niv": 62
+       "niv": 63
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 33
+       "niv": 34
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE SCHLAGER ATTACK-7",
-       "niv": 28
+       "niv": 31
       },
       {
        "slot": "stock",
        "nom": "HANBIT B56T-L9",
-       "niv": 22
+       "niv": 23
       },
       {
        "slot": "laser",
@@ -901,22 +901,22 @@
       {
        "slot": "barrel",
        "nom": "SO 898F 19\"",
-       "niv": 60
+       "niv": 61
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 33
+       "niv": 34
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE SCHLAGER ATTACK-7",
-       "niv": 28
+       "niv": 31
       },
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 0
+       "niv": 24
       }
      ]
     }
@@ -927,7 +927,7 @@
    "nom": "CSG-35",
    "cat": "SMG",
    "tier": "A",
-   "rang": 4,
+   "rang": 5,
    "lien": "https://wzstats.gg/fr/best-loadouts/csg-35-mw4",
    "builds": [
     {
@@ -998,7 +998,7 @@
    "nom": "ODEN",
    "cat": "ASSAULT_RIFLE",
    "tier": "A",
-   "rang": 5,
+   "rang": 6,
    "lien": "https://wzstats.gg/fr/best-loadouts/oden-mw4",
    "builds": [
     {
@@ -1094,7 +1094,7 @@
    "nom": "PPSH-41",
    "cat": "SMG",
    "tier": "A",
-   "rang": 6,
+   "rang": 7,
    "lien": "https://wzstats.gg/fr/best-loadouts/ppsh-41-mw4",
    "builds": [
     {
@@ -1103,27 +1103,27 @@
       {
        "slot": "barrel",
        "nom": "HANBIT CHIMMUK-INTR",
-       "niv": 5
+       "niv": 4
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 2
+       "niv": 1
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR DE 53 CARTOUCHES",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "stock",
-       "nom": "HANBIT JANGUN-H9",
-       "niv": 25
+       "nom": "HANBIT JANGGUN-H9",
+       "niv": 24
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 4
+       "niv": 3
       }
      ]
     },
@@ -1133,27 +1133,27 @@
       {
        "slot": "muzzle",
        "nom": "DOUBLE ÉVENT 1/2X28",
-       "niv": 29
+       "niv": 28
       },
       {
        "slot": "barrel",
        "nom": "HANBIT RDR-TIGER 50",
-       "niv": 33
+       "niv": 32
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 61
+       "niv": 60
       },
       {
        "slot": "stock",
-       "nom": "HANBIT JANGUN-H9",
-       "niv": 25
+       "nom": "HANBIT JANGGUN-H9",
+       "niv": 24
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 4
+       "niv": 3
       }
      ]
     },
@@ -1163,27 +1163,27 @@
       {
        "slot": "muzzle",
        "nom": "FTAC SILENT RECON",
-       "niv": 12
+       "niv": 11
       },
       {
        "slot": "barrel",
        "nom": "HANBIT RDR-TIGER 50-XL",
-       "niv": 15
+       "niv": 14
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR DE 53 CARTOUCHES",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "ammunition",
        "nom": "MUNITIONS HAUTE PRESSION 7,62 TOKAREV",
-       "niv": 9
+       "niv": 8
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 4
+       "niv": 3
       }
      ]
     },
@@ -1193,27 +1193,27 @@
       {
        "slot": "muzzle",
        "nom": "DOUBLE ÉVENT 1/2X28",
-       "niv": 29
+       "niv": 28
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 2
+       "niv": 1
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR DE 53 CARTOUCHES",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "stock",
-       "nom": "MT-L5 JINHUA",
-       "niv": 41
+       "nom": "MT-L5 JINHWA",
+       "niv": 40
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 4
+       "niv": 3
       }
      ]
     }
@@ -1224,7 +1224,7 @@
    "nom": "X-58 NYX",
    "cat": "SMG",
    "tier": "A",
-   "rang": 7,
+   "rang": 8,
    "lien": "https://wzstats.gg/fr/best-loadouts/x-58-nyx-mw4",
    "builds": [
     {
@@ -1232,28 +1232,28 @@
      "acc": [
       {
        "slot": "barrel",
-       "nom": "DOKSA 4F 304.8MM",
-       "niv": 37
+       "nom": "DOKSA 4F 305 MM",
+       "niv": 36
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 39
+       "niv": 38
       },
       {
        "slot": "rearGrip",
        "nom": "BOK-980",
-       "niv": 20
+       "niv": 19
       },
       {
        "slot": "stock",
        "nom": "CROSSE MUGI HUL-73.M",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "laser",
        "nom": "XRK CLUTCH-LS",
-       "niv": 38
+       "niv": 37
       }
      ]
     },
@@ -1262,28 +1262,28 @@
      "acc": [
       {
        "slot": "barrel",
-       "nom": "DOKSA 4F 304.8MM",
-       "niv": 37
+       "nom": "DOKSA 4F 305 MM",
+       "niv": 36
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 39
+       "niv": 38
       },
       {
        "slot": "rearGrip",
        "nom": "BOK-980",
-       "niv": 20
+       "niv": 19
       },
       {
        "slot": "stock",
-       "nom": "No Stock",
-       "niv": 0
+       "nom": "PAS DE CROSSE",
+       "niv": 16
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 12
+       "niv": 11
       }
      ]
     }
@@ -1294,67 +1294,36 @@
    "nom": "WZ.55 STRIGA",
    "cat": "SMG",
    "tier": "A",
-   "rang": 8,
+   "rang": 9,
    "lien": "https://wzstats.gg/fr/best-loadouts/wz55-striga-mw4",
    "builds": [
-    {
-     "style": "APEX",
-     "apex": "WZ.55 STRIGA CARNAGE",
-     "acc": [
-      {
-       "slot": "muzzle",
-       "nom": "FTAC SILENT RECON",
-       "niv": 13
-      },
-      {
-       "slot": "barrel",
-       "nom": "GW SENDER 500",
-       "niv": 5
-      },
-      {
-       "slot": "magazine",
-       "nom": "CHARGEUR DE 35 CARTOUCHES",
-       "niv": 10
-      },
-      {
-       "slot": "rearGrip",
-       "nom": "FTAC GUARDS",
-       "niv": 34
-      },
-      {
-       "slot": "laser",
-       "nom": "SCHLAGER VISIV-5",
-       "niv": 32
-      }
-     ]
-    },
     {
      "style": "VERSATILE",
      "acc": [
       {
        "slot": "optic",
        "nom": "SZ PRIMA-4 POINT ROUGE",
-       "niv": 59
+       "niv": 58
       },
       {
        "slot": "muzzle",
        "nom": "FTAC SILENT RECON",
-       "niv": 13
+       "niv": 12
       },
       {
        "slot": "barrel",
        "nom": "DS 9X18 PRO",
-       "niv": 44
+       "niv": 43
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR DE 35 CARTOUCHES",
-       "niv": 10
+       "niv": 9
       },
       {
        "slot": "stock",
        "nom": "CROSSE WIRE",
-       "niv": 52
+       "niv": 51
       }
      ]
     },
@@ -1364,27 +1333,58 @@
       {
        "slot": "muzzle",
        "nom": "DOUBLE ÉVENT 1/2X28",
-       "niv": 0
+       "niv": 16
       },
       {
        "slot": "barrel",
        "nom": "DS 9X18 PRO",
-       "niv": 44
+       "niv": 43
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR DE 35 CARTOUCHES",
-       "niv": 10
+       "niv": 9
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE MATUZEK 532-L",
-       "niv": 15
+       "niv": 14
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 32
+       "niv": 31
+      }
+     ]
+    },
+    {
+     "style": "APEX",
+     "apex": "WZ.55 STRIGA CARNAGE",
+     "acc": [
+      {
+       "slot": "muzzle",
+       "nom": "FTAC SILENT RECON",
+       "niv": 12
+      },
+      {
+       "slot": "barrel",
+       "nom": "GW SENDER 500",
+       "niv": 4
+      },
+      {
+       "slot": "magazine",
+       "nom": "CHARGEUR DE 35 CARTOUCHES",
+       "niv": 9
+      },
+      {
+       "slot": "rearGrip",
+       "nom": "FTAC GUARD5",
+       "niv": 33
+      },
+      {
+       "slot": "laser",
+       "nom": "SCHLAGER VISIV-5",
+       "niv": 31
       }
      ]
     }
@@ -1395,7 +1395,7 @@
    "nom": "HAN 86",
    "cat": "ASSAULT_RIFLE",
    "tier": "A",
-   "rang": 9,
+   "rang": 10,
    "lien": "https://wzstats.gg/fr/best-loadouts/han-86-mw4",
    "builds": [
     {
@@ -1465,7 +1465,7 @@
    "nom": "REZI 12",
    "cat": "SHOTGUN",
    "tier": "A",
-   "rang": 10,
+   "rang": 11,
    "lien": "https://wzstats.gg/fr/best-loadouts/rezi-12-mw4",
    "builds": [
     {
@@ -1515,12 +1515,12 @@
    "nom": "ORIS 8.6",
    "cat": "MARKSMAN_RIFLE",
    "tier": "A",
-   "rang": 11,
+   "rang": 12,
    "lien": "https://wzstats.gg/fr/best-loadouts/oris-86-mw4",
    "builds": [
     {
      "style": "APEX",
-     "apex": "ORIS 8.6 RAZOR",
+     "apex": "ORIS 8.6 RASOIR",
      "acc": [
       {
        "slot": "optic",
@@ -1530,7 +1530,7 @@
       {
        "slot": "muzzle",
        "nom": "EXP UNDERTOW GEN. 2",
-       "niv": 54
+       "niv": 55
       },
       {
        "slot": "stock",
@@ -1540,7 +1540,7 @@
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 8
+       "niv": 7
       }
      ]
     },
@@ -1550,107 +1550,27 @@
       {
        "slot": "optic",
        "nom": "CRONEN R808",
-       "niv": 12
+       "niv": 11
       },
       {
        "slot": "muzzle",
        "nom": "MATUZEK BLACKVEIL",
-       "niv": 14
+       "niv": 13
       },
       {
        "slot": "magazine",
-       "nom": "6 ROUND MAG",
-       "niv": 11
+       "nom": "CHARGEUR DE 6 CARTOUCHES",
+       "niv": 10
       },
       {
        "slot": "stock",
        "nom": "PAS DE CROSSE",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 8
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "astaroth-57-mw4",
-   "nom": "ASTAROTH .57",
-   "cat": "SNIPER_RIFLE",
-   "tier": "A",
-   "rang": 12,
-   "lien": "https://wzstats.gg/fr/best-loadouts/astaroth-57-mw4",
-   "builds": [
-    {
-     "style": "LONG_RANGE",
-     "acc": [
-      {
-       "slot": "optic",
-       "nom": "Schlager 7x",
-       "niv": 9
-      },
-      {
-       "slot": "muzzle",
-       "nom": "FSS Moodkiller",
-       "niv": 5
-      },
-      {
-       "slot": "barrel",
-       "nom": "FTAC Crosswind 30",
-       "niv": 4
-      },
-      {
-       "slot": "rearGrip",
-       "nom": "FJX S-TAC Grip",
-       "niv": 44
-      },
-      {
-       "slot": "stock",
-       "nom": "Usenko V8-LKR",
-       "niv": 3
-      }
-     ]
-    }
-   ]
-  },
-  {
-   "id": "apoc-338-mw4",
-   "nom": "APOC-338",
-   "cat": "LMG",
-   "tier": "B",
-   "rang": 1,
-   "lien": "https://wzstats.gg/fr/best-loadouts/apoc-338-mw4",
-   "builds": [
-    {
-     "style": "VERSATILE",
-     "acc": [
-      {
-       "slot": "optic",
-       "nom": "SZ MICRO D-3",
-       "niv": 0
-      },
-      {
-       "slot": "muzzle",
-       "nom": "EXP 450 RTL",
-       "niv": 0
-      },
-      {
-       "slot": "underbarrel",
-       "nom": "BRUEN RENEGADE GRIP",
-       "niv": 0
-      },
-      {
-       "slot": "stock",
-       "nom": "DEMO BAR-7 STOCK",
-       "niv": 0
-      },
-      {
-       "slot": "laser",
-       "nom": "SZ GEN.6 PEQ",
-       "niv": 0
+       "niv": 7
       }
      ]
     }
@@ -1660,8 +1580,8 @@
    "id": "finn-lmg-mw4",
    "nom": "FINN LMG",
    "cat": "LMG",
-   "tier": "B",
-   "rang": 2,
+   "tier": "A",
+   "rang": 13,
    "lien": "https://wzstats.gg/fr/best-loadouts/finn-lmg-mw4",
    "builds": [
     {
@@ -1727,11 +1647,91 @@
    ]
   },
   {
+   "id": "astaroth-57-mw4",
+   "nom": "ASTAROTH .57",
+   "cat": "SNIPER_RIFLE",
+   "tier": "A",
+   "rang": 14,
+   "lien": "https://wzstats.gg/fr/best-loadouts/astaroth-57-mw4",
+   "builds": [
+    {
+     "style": "LONG_RANGE",
+     "acc": [
+      {
+       "slot": "optic",
+       "nom": "SCHLAGER X7",
+       "niv": 8
+      },
+      {
+       "slot": "muzzle",
+       "nom": "FSS MOODKILLER",
+       "niv": 4
+      },
+      {
+       "slot": "barrel",
+       "nom": "FTAC Crosswind 30\"",
+       "niv": 3
+      },
+      {
+       "slot": "rearGrip",
+       "nom": "POIGNÉE FJX S-TAC",
+       "niv": 43
+      },
+      {
+       "slot": "stock",
+       "nom": "USENKO V8-LKR",
+       "niv": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "apoc-338-mw4",
+   "nom": "APOC-338",
+   "cat": "LMG",
+   "tier": "B",
+   "rang": 1,
+   "lien": "https://wzstats.gg/fr/best-loadouts/apoc-338-mw4",
+   "builds": [
+    {
+     "style": "VERSATILE",
+     "acc": [
+      {
+       "slot": "optic",
+       "nom": "SZ MICRO D-3",
+       "niv": 0
+      },
+      {
+       "slot": "muzzle",
+       "nom": "EXP 450 RTL",
+       "niv": 0
+      },
+      {
+       "slot": "underbarrel",
+       "nom": "BRUEN RENEGADE GRIP",
+       "niv": 0
+      },
+      {
+       "slot": "stock",
+       "nom": "DEMO BAR-7 STOCK",
+       "niv": 0
+      },
+      {
+       "slot": "laser",
+       "nom": "SZ GEN.6 PEQ",
+       "niv": 0
+      }
+     ]
+    }
+   ]
+  },
+  {
    "id": "type-73-mw4",
    "nom": "TYPE 73",
    "cat": "LMG",
    "tier": "B",
-   "rang": 3,
+   "rang": 2,
    "lien": "https://wzstats.gg/fr/best-loadouts/type-73-mw4",
    "builds": [
     {
@@ -1740,27 +1740,27 @@
       {
        "slot": "optic",
        "nom": "FJX 708 PRO",
-       "niv": 8
+       "niv": 7
       },
       {
        "slot": "muzzle",
        "nom": "IVANOV QR600",
-       "niv": 0
+       "niv": 11
       },
       {
        "slot": "barrel",
        "nom": "RSS-40F 12\"",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "rearGrip",
        "nom": "EXP ZBR-904",
-       "niv": 9
+       "niv": 8
       },
       {
        "slot": "laser",
        "nom": "QFL-S4.5",
-       "niv": 6
+       "niv": 5
       }
      ]
     },
@@ -1771,27 +1771,27 @@
       {
        "slot": "optic",
        "nom": "IOTA-D",
-       "niv": 35
+       "niv": 37
       },
       {
        "slot": "muzzle",
-       "nom": "GAUGE-12 MONO",
-       "niv": 39
+       "nom": "CALIBRE 12 MONO",
+       "niv": 42
       },
       {
        "slot": "barrel",
-       "nom": "HAEBANG ET-9D 772.16MM",
-       "niv": 34
+       "nom": "HAEBANG ET-9D 772MM",
+       "niv": 36
       },
       {
        "slot": "stock",
        "nom": "FTAC RZRO STOCK",
-       "niv": 22
+       "niv": 21
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 25
+       "niv": 26
       }
      ]
     }
@@ -1802,7 +1802,7 @@
    "nom": "MAR-9",
    "cat": "MARKSMAN_RIFLE",
    "tier": "B",
-   "rang": 4,
+   "rang": 3,
    "lien": "https://wzstats.gg/fr/best-loadouts/mar-9-mw4",
    "builds": [
     {
@@ -1842,7 +1842,7 @@
    "nom": "CRONEN SQUALL",
    "cat": "ASSAULT_RIFLE",
    "tier": "B",
-   "rang": 5,
+   "rang": 4,
    "lien": "https://wzstats.gg/fr/best-loadouts/cronen-squall-mw4",
    "builds": [
     {
@@ -1913,7 +1913,7 @@
    "nom": "SIGNAL 50",
    "cat": "SNIPER_RIFLE",
    "tier": "B",
-   "rang": 6,
+   "rang": 5,
    "lien": "https://wzstats.gg/fr/best-loadouts/signal-50-mw4",
    "builds": [
     {
@@ -1954,7 +1954,7 @@
    "nom": "WARLORD",
    "cat": "SHOTGUN",
    "tier": "B",
-   "rang": 7,
+   "rang": 6,
    "lien": "https://wzstats.gg/fr/best-loadouts/warlord-mw4",
    "builds": [
     {
@@ -1962,28 +1962,28 @@
      "acc": [
       {
        "slot": "muzzle",
-       "nom": "WX-600 CHOKE",
-       "niv": 0
+       "nom": "CHOKE WX-600",
+       "niv": 43
       },
       {
        "slot": "barrel",
        "nom": "MUGI CHUJEOK-800",
-       "niv": 0
+       "niv": 5
       },
       {
        "slot": "rearGrip",
-       "nom": "DV3-SINSQK GRIP",
-       "niv": 0
+       "nom": "POIGNÉE DV3-SINSOK",
+       "niv": 7
       },
       {
        "slot": "stock",
-       "nom": "MUGI D40 STOCK",
-       "niv": 0
+       "nom": "CROSSE MUGI D40",
+       "niv": 4
       },
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 0
+       "niv": 36
       }
      ]
     }
