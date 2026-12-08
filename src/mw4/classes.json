@@ -1,6 +1,6 @@
 {
  "source": "https://wzstats.gg/fr/mw4/meta",
- "maj": "2026-11-23",
+ "maj": "2026-11-26",
  "armes": [
   {
    "id": "cronen-osprey-mw4",
@@ -1590,27 +1590,27 @@
       {
        "slot": "optic",
        "nom": "SLIMLINE ELITE",
-       "niv": 7
+       "niv": 6
       },
       {
        "slot": "muzzle",
        "nom": "FTAC DOMINION",
-       "niv": 9
+       "niv": 8
       },
       {
        "slot": "barrel",
        "nom": "FTAC FIREBASE-70 15\"",
-       "niv": 2
+       "niv": 1
       },
       {
        "slot": "rearGrip",
        "nom": "XRK AURA-5",
-       "niv": 8
+       "niv": 7
       },
       {
        "slot": "stock",
        "nom": "HANBIT TECH50 GEN.5",
-       "niv": 5
+       "niv": 4
       }
      ]
     },
@@ -1620,27 +1620,27 @@
       {
        "slot": "optic",
        "nom": "IOTA-D",
-       "niv": 40
+       "niv": 44
       },
       {
        "slot": "muzzle",
-       "nom": "XRK MIL-TAC SUPPRESSOR",
-       "niv": 36
+       "nom": "SILENCIEUX XRK MIL-TAC",
+       "niv": 39
       },
       {
        "slot": "underbarrel",
-       "nom": "BRUEN RENEGADE GRIP",
-       "niv": 45
+       "nom": "POIGNÉE BRUEN RENEGADE",
+       "niv": 50
       },
       {
        "slot": "magazine",
-       "nom": "75 ROUND BOX MAG",
-       "niv": 34
+       "nom": "CHARGEUR BOÎTE DE 75 CARTOUCHES",
+       "niv": 37
       },
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 44
+       "niv": 49
       }
      ]
     }
