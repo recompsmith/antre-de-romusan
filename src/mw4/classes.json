@@ -1,53 +1,13 @@
 {
  "source": "https://wzstats.gg/fr/mw4/meta",
- "maj": "2026-11-26",
+ "maj": "2026-12-03",
  "armes": [
-  {
-   "id": "cronen-osprey-mw4",
-   "nom": "CRONEN OSPREY",
-   "cat": "ASSAULT_RIFLE",
-   "tier": "META",
-   "rang": 1,
-   "lien": "https://wzstats.gg/fr/best-loadouts/cronen-osprey-mw4",
-   "builds": [
-    {
-     "style": "VERSATILE",
-     "acc": [
-      {
-       "slot": "muzzle",
-       "nom": "FSS IS300",
-       "niv": 21
-      },
-      {
-       "slot": "underbarrel",
-       "nom": "POIGNÉE FSS TAC90",
-       "niv": 6
-      },
-      {
-       "slot": "rearGrip",
-       "nom": "POIGNÉE ROBUSTE A56",
-       "niv": 46
-      },
-      {
-       "slot": "stock",
-       "nom": "FT STALWART MK2",
-       "niv": 50
-      },
-      {
-       "slot": "laser",
-       "nom": "SA LAZ-500",
-       "niv": 52
-      }
-     ]
-    }
-   ]
-  },
   {
    "id": "axion-mw4",
    "nom": "AXION",
    "cat": "ASSAULT_RIFLE",
    "tier": "META",
-   "rang": 2,
+   "rang": 1,
    "lien": "https://wzstats.gg/fr/best-loadouts/axion-mw4",
    "builds": [
     {
@@ -173,7 +133,7 @@
    "nom": "ISO NIGHTSHADE",
    "cat": "SMG",
    "tier": "META",
-   "rang": 3,
+   "rang": 2,
    "lien": "https://wzstats.gg/fr/best-loadouts/iso-nightshade-mw4",
    "builds": [
     {
@@ -293,6 +253,46 @@
        "slot": "stock",
        "nom": "CROSSE GI-80 MILSPEC",
        "niv": 16
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cronen-osprey-mw4",
+   "nom": "CRONEN OSPREY",
+   "cat": "ASSAULT_RIFLE",
+   "tier": "META",
+   "rang": 3,
+   "lien": "https://wzstats.gg/fr/best-loadouts/cronen-osprey-mw4",
+   "builds": [
+    {
+     "style": "VERSATILE",
+     "acc": [
+      {
+       "slot": "muzzle",
+       "nom": "FSS IS300",
+       "niv": 21
+      },
+      {
+       "slot": "underbarrel",
+       "nom": "POIGNÉE FSS TAC90",
+       "niv": 6
+      },
+      {
+       "slot": "rearGrip",
+       "nom": "POIGNÉE ROBUSTE A56",
+       "niv": 46
+      },
+      {
+       "slot": "stock",
+       "nom": "FT STALWART MK2",
+       "niv": 50
+      },
+      {
+       "slot": "laser",
+       "nom": "SA LAZ-500",
+       "niv": 52
       }
      ]
     }
@@ -460,11 +460,25 @@
    ]
   },
   {
+   "id": "jak-12-mw4",
+   "nom": "JAK 12",
+   "cat": "SHOTGUN",
+   "tier": "META",
+   "rang": 5,
+   "lien": "https://wzstats.gg/fr/best-loadouts/jak-12-mw4",
+   "builds": [
+    {
+     "style": "SHORT_RANGE",
+     "acc": []
+    }
+   ]
+  },
+  {
    "id": "mosin-nagant-mw4",
    "nom": "MOSIN-NAGANT",
    "cat": "MARKSMAN_RIFLE",
    "tier": "META",
-   "rang": 5,
+   "rang": 6,
    "lien": "https://wzstats.gg/fr/best-loadouts/mosin-nagant-mw4",
    "builds": [
     {
@@ -499,7 +513,7 @@
    "nom": "KG-7 VULCAN",
    "cat": "SNIPER_RIFLE",
    "tier": "META",
-   "rang": 6,
+   "rang": 7,
    "lien": "https://wzstats.gg/fr/best-loadouts/kg-7-vulcan-mw4",
    "builds": [
     {
@@ -550,82 +564,11 @@
    ]
   },
   {
-   "id": "hyeon-burst-mw4",
-   "nom": "HYEON BURST",
-   "cat": "ASSAULT_RIFLE",
-   "tier": "A",
-   "rang": 1,
-   "lien": "https://wzstats.gg/fr/best-loadouts/hyeon-burst-mw4",
-   "builds": [
-    {
-     "style": "APEX",
-     "apex": "HYEON HYPER RAFALE",
-     "acc": [
-      {
-       "slot": "muzzle",
-       "nom": "FSS IS40",
-       "niv": 20
-      },
-      {
-       "slot": "barrel",
-       "nom": "MUGI INGOEM 559 MM",
-       "niv": 45
-      },
-      {
-       "slot": "underbarrel",
-       "nom": "POIGNÉE FSS TAC90",
-       "niv": 40
-      },
-      {
-       "slot": "stock",
-       "nom": "SABOT DE CROSSE HVY-80",
-       "niv": 4
-      },
-      {
-       "slot": "laser",
-       "nom": "SZ GEN.6 PEQ",
-       "niv": 3
-      }
-     ]
-    },
-    {
-     "style": "BURST",
-     "acc": [
-      {
-       "slot": "muzzle",
-       "nom": "ZLR REVERB90",
-       "niv": 19
-      },
-      {
-       "slot": "barrel",
-       "nom": "MUGI INGOEM 559 MM",
-       "niv": 45
-      },
-      {
-       "slot": "underbarrel",
-       "nom": "POIGNÉE FSS TAC90",
-       "niv": 40
-      },
-      {
-       "slot": "rearGrip",
-       "nom": "HYN-MEIPEUL",
-       "niv": 7
-      },
-      {
-       "slot": "laser",
-       "nom": "SA LAZ-500",
-       "niv": 51
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "vel-46-mw4",
    "nom": "VEL 46",
    "cat": "SMG",
    "tier": "A",
-   "rang": 2,
+   "rang": 1,
    "lien": "https://wzstats.gg/fr/best-loadouts/vel-46-mw4",
    "builds": [
     {
@@ -746,6 +689,77 @@
        "slot": "stock",
        "nom": "CROSSE EXP LOCKDOWN",
        "niv": 15
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hyeon-burst-mw4",
+   "nom": "HYEON BURST",
+   "cat": "ASSAULT_RIFLE",
+   "tier": "A",
+   "rang": 2,
+   "lien": "https://wzstats.gg/fr/best-loadouts/hyeon-burst-mw4",
+   "builds": [
+    {
+     "style": "APEX",
+     "apex": "HYEON HYPER RAFALE",
+     "acc": [
+      {
+       "slot": "muzzle",
+       "nom": "FSS IS40",
+       "niv": 20
+      },
+      {
+       "slot": "barrel",
+       "nom": "MUGI INGOEM 559 MM",
+       "niv": 45
+      },
+      {
+       "slot": "underbarrel",
+       "nom": "POIGNÉE FSS TAC90",
+       "niv": 40
+      },
+      {
+       "slot": "stock",
+       "nom": "SABOT DE CROSSE HVY-80",
+       "niv": 4
+      },
+      {
+       "slot": "laser",
+       "nom": "SZ GEN.6 PEQ",
+       "niv": 3
+      }
+     ]
+    },
+    {
+     "style": "BURST",
+     "acc": [
+      {
+       "slot": "muzzle",
+       "nom": "ZLR REVERB90",
+       "niv": 19
+      },
+      {
+       "slot": "barrel",
+       "nom": "MUGI INGOEM 559 MM",
+       "niv": 45
+      },
+      {
+       "slot": "underbarrel",
+       "nom": "POIGNÉE FSS TAC90",
+       "niv": 40
+      },
+      {
+       "slot": "rearGrip",
+       "nom": "HYN-MEIPEUL",
+       "niv": 7
+      },
+      {
+       "slot": "laser",
+       "nom": "SA LAZ-500",
+       "niv": 51
       }
      ]
     }
@@ -2174,6 +2188,15 @@
    "tier": "D",
    "rang": 5,
    "lien": "https://wzstats.gg/fr/best-loadouts/fss-carbon-edge-1095-mw4",
+   "builds": []
+  },
+  {
+   "id": "zlr-talonhawk-mw4",
+   "nom": "ZLR Talonhawk",
+   "cat": "MELEE",
+   "tier": "D",
+   "rang": 6,
+   "lien": "https://wzstats.gg/fr/best-loadouts/zlr-talonhawk-mw4",
    "builds": []
   }
  ]
