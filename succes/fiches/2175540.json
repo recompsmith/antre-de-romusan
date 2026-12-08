@@ -29,7 +29,7 @@
     "ACHIEVEMENT_BATTLEMASTER": { "conseil": "Se fait tout seul en jouant : chaque combat gagné compte." },
     "ACHIEVEMENT_FORMULATIONMASTER": { "conseil": "Chaque synthèse compte." },
     "ACHIEVEMENT_MEDALMASTER": { "conseil": "Fouille les coffres et les éclats au sol de chaque zone.", "aConfirmer": true },
-    "ACHIEVEMENT_MONSTERMASTER": { "conseil": "Les recettes de rang X sont dans l'onglet Synthèse du carnet.", "lien": "https://romusan495.github.io/antre-de-romusan/dqm3/", "aConfirmer": true },
+    "ACHIEVEMENT_MONSTERMASTER": { "conseil": "Les recettes de rang X sont dans l'onglet Synthèse du carnet.", "lien": "https://recompsmith.github.io/antre-de-romusan/dqm3/", "aConfirmer": true },
     "ACHIEVEMENT_ALLACHIEVEMENT": { "depuis": "fin", "conseil": "Tous les autres succès." }
   }
 }
