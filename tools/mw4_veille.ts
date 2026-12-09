@@ -26,14 +26,12 @@ async function etatNg(url: string) {
   return JSON.parse(m[1]);
 }
 
-const majClasses: string[] = []; // dates de mise à jour des classes elles-mêmes
-
 function builds(state: any, id: string): Build[] {
   const b = state[`store:builds-with-attachment-mw4-mw4-${id}`]?.builds;
   if (!Array.isArray(b)) throw new Error(`classes introuvables pour ${id} : la structure du site a changé`);
   return b.filter((x: any) => x.isPublished && x.type === "mw4")
     .sort((x: any, y: any) => (x.position ?? 99) - (y.position ?? 99))
-    .map((x: any) => (x.updatedAt && majClasses.push(x.updatedAt), {
+    .map((x: any) => ({
       style: x.playstyle ?? "",
       ...(x.apex?.name ? { apex: x.apex.name } : {}),
       acc: ORDRE_SLOTS.filter((s) => x[s]?.name).map((s) => ({ slot: s, nom: x[s].name, niv: x[s].unlockedAtWeaponLevel ?? 0 })),
@@ -77,16 +75,15 @@ if (avant) {
   for (const [id, b] of Object.entries(avant.armes)) if (!armes[id]) changements.push(`- **${b.nom}** sort de la tier list`);
 }
 
-// Données du site : stables tant que rien ne change (pas de date du jour), pour ne committer que les vrais changements.
-const majSite = [...majClasses, ...Object.values(armes).map((a) => a.maj)].filter(Boolean).sort().pop() ?? "";
-const site = {
-  source: URL_META,
-  maj: majSite.slice(0, 10),
-  armes: Object.entries(armes).map(([id, a]) => ({ id, nom: a.nom, cat: a.cat, tier: a.tier, rang: a.rang, lien: lien(id), builds: a.builds })),
-};
-const siteJson = JSON.stringify(site, null, 1) + "\n";
+// Données du site : la date est celle du jour où la veille voit un changement (wzstats ne date pas ses modifications
+// de classes de façon fiable) ; elle ne bouge pas sinon, pour ne committer que les vrais changements.
+const listeArmes = Object.entries(armes).map(([id, a]) => ({ id, nom: a.nom, cat: a.cat, tier: a.tier, rang: a.rang, lien: lien(id), builds: a.builds }));
 let siteAvant = "";
 try { siteAvant = await Deno.readTextFile(SORTIE); } catch { /* absent */ }
+const precedent = siteAvant ? JSON.parse(siteAvant) : null;
+const inchange = precedent && JSON.stringify(precedent.armes) === JSON.stringify(listeArmes);
+const site = { source: URL_META, maj: inchange ? precedent.maj : new Date().toLocaleDateString("sv-SE"), armes: listeArmes };
+const siteJson = JSON.stringify(site, null, 1) + "\n";
 if (siteJson !== siteAvant) await Deno.writeTextFile(SORTIE, siteJson);
 
 const lignes = [
