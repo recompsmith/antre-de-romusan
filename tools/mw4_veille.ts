@@ -1,8 +1,9 @@
 // Veille de la méta MW4 (multijoueur) sur wzstats.gg.
-// - lit la tier list (page méta) et, pour chaque arme dont la classe a changé, sa page de classes ;
+// - lit la tier list (page méta) et la page de classes de chaque arme, à chaque passage :
+//   la date par arme de la page méta n'est pas mise à jour quand wzstats change une classe ;
 // - compare avec le passage précédent et écrit un rapport (veille/mw4-rapport.md) ;
 // - écrit src/mw4/classes.json, utilisé par la page MW4 du site (source citée sur chaque arme).
-// Usage : deno run -A tools/mw4_veille.ts   (option --tout : relire toutes les pages d'armes)
+// Usage : deno run -A tools/mw4_veille.ts
 const BASE = "https://wzstats.gg/fr";
 const URL_META = `${BASE}/mw4/meta`;
 const UA = { "user-agent": "Mozilla/5.0 (veille perso antre-de-romusan)" };
@@ -25,12 +26,14 @@ async function etatNg(url: string) {
   return JSON.parse(m[1]);
 }
 
+const majClasses: string[] = []; // dates de mise à jour des classes elles-mêmes
+
 function builds(state: any, id: string): Build[] {
   const b = state[`store:builds-with-attachment-mw4-mw4-${id}`]?.builds;
   if (!Array.isArray(b)) throw new Error(`classes introuvables pour ${id} : la structure du site a changé`);
   return b.filter((x: any) => x.isPublished && x.type === "mw4")
     .sort((x: any, y: any) => (x.position ?? 99) - (y.position ?? 99))
-    .map((x: any) => ({
+    .map((x: any) => (x.updatedAt && majClasses.push(x.updatedAt), {
       style: x.playstyle ?? "",
       ...(x.apex?.name ? { apex: x.apex.name } : {}),
       acc: ORDRE_SLOTS.filter((s) => x[s]?.name).map((s) => ({ slot: s, nom: x[s].name, niv: x[s].unlockedAtWeaponLevel ?? 0 })),
@@ -44,7 +47,6 @@ const infos: Record<string, any> = Object.fromEntries(store.weapons.map((w: any)
 
 let avant: Etat | null = null;
 try { avant = JSON.parse(await Deno.readTextFile(ETAT)); } catch { /* premier passage */ }
-const tout = Deno.args.includes("--tout");
 
 const armes: Record<string, Arme> = {};
 let lues = 0;
@@ -52,13 +54,9 @@ for (const tier of TIERS) {
   for (const [i, id] of (store.wzStatsTierList.mw4[tier] ?? []).entries()) {
     const w = infos[id] ?? {};
     const maj = w.mostRecentUpdatedAtByType?.mw4 ?? w.mostRecentUpdatedAt ?? "";
-    const prec = avant?.armes[id];
-    let b = prec?.builds;
-    if (tout || !b || prec?.maj !== maj) {
-      if (lues++) await new Promise((r) => setTimeout(r, 1500)); // une page à la fois, sans insister
-      b = builds(await etatNg(`${BASE}/best-loadouts/${id}`), id);
-    }
-    armes[id] = { nom: w.name ?? id, cat: w.type?.id ?? "", tier, rang: i + 1, maj, builds: b ?? [] };
+    if (lues++) await new Promise((r) => setTimeout(r, 1500)); // une page à la fois, sans insister
+    const b = builds(await etatNg(`${BASE}/best-loadouts/${id}`), id);
+    armes[id] = { nom: w.name ?? id, cat: w.type?.id ?? "", tier, rang: i + 1, maj, builds: b };
   }
 }
 
@@ -80,7 +78,7 @@ if (avant) {
 }
 
 // Données du site : stables tant que rien ne change (pas de date du jour), pour ne committer que les vrais changements.
-const majSite = Object.values(armes).map((a) => a.maj).filter(Boolean).sort().pop() ?? "";
+const majSite = [...majClasses, ...Object.values(armes).map((a) => a.maj)].filter(Boolean).sort().pop() ?? "";
 const site = {
   source: URL_META,
   maj: majSite.slice(0, 10),

@@ -16,27 +16,27 @@
       {
        "slot": "barrel",
        "nom": "MATUZEK S5-BRACE",
-       "niv": 29
+       "niv": 28
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 31
+       "niv": 30
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE DE VERROUILLAGE MATUZEK",
-       "niv": 23
+       "niv": 22
       },
       {
        "slot": "stock",
        "nom": "CROSSE TA HARROW",
-       "niv": 2
+       "niv": 1
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 9
+       "niv": 8
       }
      ]
     },
@@ -47,22 +47,22 @@
       {
        "slot": "muzzle",
        "nom": "FSS IS300",
-       "niv": 28
+       "niv": 27
       },
       {
        "slot": "barrel",
        "nom": "XRK 09-RTAC PRO",
-       "niv": 52
+       "niv": 51
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR À TAMBOUR DE 100 CARTOUCHES",
-       "niv": 38
+       "niv": 37
       },
       {
        "slot": "ammunition",
        "nom": "MUNITIONS DÉCHIRANTES .300 BLK",
-       "niv": 48
+       "niv": 47
       }
      ]
     },
@@ -72,27 +72,27 @@
       {
        "slot": "muzzle",
        "nom": "FSS IS40",
-       "niv": 56
+       "niv": 55
       },
       {
        "slot": "barrel",
        "nom": "XRK 09-RTAC PRO",
-       "niv": 52
+       "niv": 51
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE GS50",
-       "niv": 55
+       "niv": 54
       },
       {
        "slot": "stock",
        "nom": "XRK RELAY 7",
-       "niv": 59
+       "niv": 58
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 9
+       "niv": 8
       }
      ]
     },
@@ -102,12 +102,12 @@
       {
        "slot": "optic",
        "nom": "SZ PRIMA-4 POINT ROUGE",
-       "niv": 35
+       "niv": 34
       },
       {
        "slot": "muzzle",
        "nom": "CORVUS LVL-40",
-       "niv": 63
+       "niv": 62
       },
       {
        "slot": "barrel",
@@ -117,12 +117,12 @@
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 7
+       "niv": 6
       },
       {
        "slot": "stock",
        "nom": "CRONEN BLACKSTONE-6P",
-       "niv": 15
+       "niv": 14
       }
      ]
     }
@@ -142,27 +142,27 @@
       {
        "slot": "muzzle",
        "nom": "XRK HERDER 40",
-       "niv": 17
+       "niv": 16
       },
       {
        "slot": "barrel",
        "nom": "ZLR CARBON-900",
-       "niv": 41
+       "niv": 40
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 55
+       "niv": 54
       },
       {
        "slot": "rearGrip",
        "nom": "DEMO STP-1",
-       "niv": 6
+       "niv": 5
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 43
+       "niv": 42
       }
      ]
     },
@@ -172,27 +172,27 @@
       {
        "slot": "muzzle",
        "nom": "FSS CRACKDOWN",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "barrel",
        "nom": "ZLR MAG-Z 9\"",
-       "niv": 2
+       "niv": 1
       },
       {
        "slot": "ammunition",
-       "nom": "MUNITIONS DÉCHIRANTES 9 MM PARABELLUM",
-       "niv": 8
+       "nom": "MUNITIONS DÉCHIRANTES 9 MM PARABELLUM",
+       "niv": 7
       },
       {
        "slot": "rearGrip",
        "nom": "DEMO STP-1",
-       "niv": 6
+       "niv": 5
       },
       {
        "slot": "stock",
        "nom": "CROSSE GI-80 MILSPEC",
-       "niv": 16
+       "niv": 15
       }
      ]
     },
@@ -202,27 +202,27 @@
       {
        "slot": "muzzle",
        "nom": "DEMO IRONSHADE",
-       "niv": 40
+       "niv": 39
       },
       {
        "slot": "barrel",
        "nom": "RT OUTRIDE-X 8\"",
-       "niv": 22
+       "niv": 21
       },
       {
        "slot": "rearGrip",
        "nom": "DEMO STP-1",
-       "niv": 6
+       "niv": 5
       },
       {
        "slot": "stock",
        "nom": "CROSSE EXP G2-44",
-       "niv": 5
+       "niv": 4
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 43
+       "niv": 42
       }
      ]
     },
@@ -232,27 +232,27 @@
       {
        "slot": "muzzle",
        "nom": "COMPENSATEUR 212 LC40",
-       "niv": 15
+       "niv": 14
       },
       {
        "slot": "barrel",
        "nom": "ZLR CARBON-900",
-       "niv": 41
+       "niv": 40
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 23
+       "niv": 22
       },
       {
        "slot": "rearGrip",
        "nom": "BRUEN MOD3",
-       "niv": 35
+       "niv": 34
       },
       {
        "slot": "stock",
        "nom": "CROSSE GI-80 MILSPEC",
-       "niv": 16
+       "niv": 15
       }
      ]
     }
@@ -272,27 +272,27 @@
       {
        "slot": "muzzle",
        "nom": "FSS IS300",
-       "niv": 21
+       "niv": 43
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 6
+       "niv": 16
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE ROBUSTE A56",
-       "niv": 46
+       "niv": 15
       },
       {
        "slot": "stock",
        "nom": "FT STALWART MK2",
-       "niv": 50
+       "niv": 22
       },
       {
        "slot": "laser",
        "nom": "SA LAZ-500",
-       "niv": 52
+       "niv": 26
       }
      ]
     }
@@ -308,32 +308,32 @@
    "builds": [
     {
      "style": "APEX",
-     "apex": "M4 Hurricane",
+     "apex": "M4 RAFALE",
      "acc": [
       {
        "slot": "optic",
        "nom": "IOTA-D",
-       "niv": 66
+       "niv": 65
       },
       {
        "slot": "muzzle",
        "nom": "FSS IS300",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 38
+       "niv": 37
       },
       {
        "slot": "stock",
-       "nom": "Hurricane Stock",
-       "niv": 72
+       "nom": "CROSSE HURRICANE",
+       "niv": 71
       },
       {
        "slot": "laser",
        "nom": "SA LAZ-500",
-       "niv": 24
+       "niv": 23
       }
      ]
     },
@@ -343,27 +343,27 @@
       {
        "slot": "muzzle",
        "nom": "FSS IS300",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 38
+       "niv": 37
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE ZLR PHASE",
-       "niv": 55
+       "niv": 54
       },
       {
        "slot": "stock",
        "nom": "CROSSE ZLR ASP50",
-       "niv": 44
+       "niv": 43
       },
       {
        "slot": "laser",
        "nom": "SA LAZ-500",
-       "niv": 24
+       "niv": 23
       }
      ]
     },
@@ -373,27 +373,27 @@
       {
        "slot": "optic",
        "nom": "SLIMLINE ELITE",
-       "niv": 13
+       "niv": 12
       },
       {
        "slot": "muzzle",
        "nom": "FSS IS300",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "ammunition",
-       "nom": "MUNITIONS HAUTE PRESSION 5,56 OTAN",
-       "niv": 3
+       "nom": "MUNITIONS HAUTE PRESSION 5,56 OTAN",
+       "niv": 2
       },
       {
        "slot": "stock",
        "nom": "CROSSE FIXE PF1",
-       "niv": 14
+       "niv": 13
       },
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 2
+       "niv": 1
       }
      ]
     },
@@ -403,27 +403,27 @@
       {
        "slot": "muzzle",
        "nom": "CORVUS LVL-40",
-       "niv": 53
+       "niv": 52
       },
       {
        "slot": "barrel",
        "nom": "FT CANNONADE 7\"",
-       "niv": 7
+       "niv": 6
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE ZLR PHASE",
-       "niv": 55
+       "niv": 54
       },
       {
        "slot": "stock",
        "nom": "CROSSE ZLR ASP50",
-       "niv": 44
+       "niv": 43
       },
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 2
+       "niv": 1
       }
      ]
     },
@@ -433,27 +433,27 @@
       {
        "slot": "muzzle",
        "nom": "CORVUS LVL-40",
-       "niv": 53
+       "niv": 52
       },
       {
        "slot": "barrel",
        "nom": "16\" HIGHMARK BARREL",
-       "niv": 18
+       "niv": 17
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 38
+       "niv": 37
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE BRACE DX",
-       "niv": 10
+       "niv": 9
       },
       {
        "slot": "stock",
        "nom": "CROSSE FIXE PF1",
-       "niv": 14
+       "niv": 13
       }
      ]
     }
@@ -487,12 +487,12 @@
       {
        "slot": "optic",
        "nom": "CRONEN R808",
-       "niv": 9
+       "niv": 8
       },
       {
        "slot": "muzzle",
        "nom": "DS RKT-90",
-       "niv": 22
+       "niv": 21
       },
       {
        "slot": "barrel",
@@ -522,7 +522,7 @@
       {
        "slot": "optic",
        "nom": "CRONEN R808",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "muzzle",
@@ -532,7 +532,7 @@
       {
        "slot": "barrel",
        "nom": "TT BAEM 12\"",
-       "niv": 5
+       "niv": 4
       }
      ]
     },
@@ -542,22 +542,22 @@
       {
        "slot": "optic",
        "nom": "HANBIT 3080 FIRELINE",
-       "niv": 14
+       "niv": 13
       },
       {
        "slot": "muzzle",
        "nom": "DS RKT-90",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "barrel",
        "nom": "TT BAEM 12\"",
-       "niv": 5
+       "niv": 4
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 7
+       "niv": 6
       }
      ]
     }
@@ -577,27 +577,27 @@
       {
        "slot": "muzzle",
        "nom": "XRK HERDER 40",
-       "niv": 51
+       "niv": 50
       },
       {
        "slot": "barrel",
        "nom": "VB-46 SERIES 11",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 10
+       "niv": 9
       },
       {
        "slot": "stock",
        "nom": "VEL 46 ÉTENDUE",
-       "niv": 20
+       "niv": 19
       },
       {
        "slot": "laser",
-       "nom": "Schlager Visiv-5",
-       "niv": 0
+       "nom": "SCHLAGER VISIV-5",
+       "niv": 22
       }
      ]
     },
@@ -608,27 +608,27 @@
       {
        "slot": "muzzle",
        "nom": "COMPENSATEUR 212 LC40",
-       "niv": 27
+       "niv": 26
       },
       {
        "slot": "barrel",
        "nom": "VB-46 SERIES 11",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 10
+       "niv": 9
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE DE COMBAT LM",
-       "niv": 40
+       "niv": 39
       },
       {
        "slot": "laser",
-       "nom": "Schlager Visiv-5",
-       "niv": 0
+       "nom": "SCHLAGER VISIV-5",
+       "niv": 22
       }
      ]
     },
@@ -638,27 +638,27 @@
       {
        "slot": "muzzle",
        "nom": "COMPENSATEUR 212 LC40",
-       "niv": 27
+       "niv": 26
       },
       {
        "slot": "barrel",
        "nom": "CANON RV-B V2",
-       "niv": 45
+       "niv": 44
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE DE COMBAT LM",
-       "niv": 40
+       "niv": 39
       },
       {
        "slot": "stock",
        "nom": "CROSSE EXP U-TURN",
-       "niv": 37
+       "niv": 36
       },
       {
        "slot": "laser",
-       "nom": "Schlager Visiv-5",
-       "niv": 0
+       "nom": "SCHLAGER VISIV-5",
+       "niv": 22
       }
      ]
     },
@@ -668,27 +668,27 @@
       {
        "slot": "muzzle",
        "nom": "COMPENSATEUR 212 LC40",
-       "niv": 27
+       "niv": 26
       },
       {
        "slot": "barrel",
        "nom": "CANON XRK TANGO 380",
-       "niv": 25
+       "niv": 24
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 10
+       "niv": 9
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE V46 R-SKEL",
-       "niv": 9
+       "niv": 8
       },
       {
        "slot": "stock",
        "nom": "CROSSE EXP LOCKDOWN",
-       "niv": 15
+       "niv": 14
       }
      ]
     }
@@ -780,27 +780,27 @@
       {
        "slot": "muzzle",
        "nom": "IVANOV QR600",
-       "niv": 65
+       "niv": 61
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE TECHNIQUE HANBIT",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "stock",
        "nom": "CROSSE SPETSNAZ S10",
-       "niv": 19
+       "niv": 18
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 30
+       "niv": 29
       }
      ]
     },
@@ -810,27 +810,27 @@
       {
        "slot": "optic",
        "nom": "CRONEN ZERO-K",
-       "niv": 35
+       "niv": 33
       },
       {
        "slot": "muzzle",
        "nom": "FT HYPERPORT 408",
-       "niv": 16
+       "niv": 15
       },
       {
        "slot": "barrel",
        "nom": "TT 414-R HIGHTAC",
-       "niv": 2
+       "niv": 1
       },
       {
        "slot": "stock",
        "nom": "KASTOV DOGFIGHTER 27",
-       "niv": 42
+       "niv": 39
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 30
+       "niv": 29
       }
      ]
     },
@@ -840,27 +840,27 @@
       {
        "slot": "optic",
        "nom": "CRONEN ZERO-K",
-       "niv": 35
+       "niv": 33
       },
       {
        "slot": "muzzle",
        "nom": "FT HYPERPORT 408",
-       "niv": 16
+       "niv": 15
       },
       {
        "slot": "barrel",
        "nom": "HAEBANG MT-414 MM",
-       "niv": 14
+       "niv": 13
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS FIRELINE",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "stock",
        "nom": "CROSSE SPETSNAZ S10",
-       "niv": 19
+       "niv": 18
       }
      ]
     }
@@ -949,59 +949,59 @@
      "acc": [
       {
        "slot": "muzzle",
-       "nom": "EXP Forage-Hvy",
-       "niv": 35
+       "nom": "EXP FORAGE-HVY",
+       "niv": 32
       },
       {
        "slot": "underbarrel",
-       "nom": "CQC Stop",
-       "niv": 28
+       "nom": "BUTÉE DE COMBAT RAPPROCHÉ",
+       "niv": 20
       },
       {
        "slot": "magazine",
-       "nom": "40 Round Mag",
-       "niv": 17
+       "nom": "CHARGEUR DE 40 CARTOUCHES",
+       "niv": 6
       },
       {
        "slot": "stock",
-       "nom": "XRK Slight Stock",
-       "niv": 26
+       "nom": "CROSSE LÉGÈRE XRK",
+       "niv": 18
       },
       {
        "slot": "laser",
-       "nom": "SA Laz-500",
-       "niv": 40
+       "nom": "SA LAZ-500",
+       "niv": 39
       }
      ]
     },
     {
      "style": "APEX",
-     "apex": "CSG Crossfire",
+     "apex": "CSG FRAPPE CROISÉE",
      "acc": [
       {
        "slot": "muzzle",
-       "nom": "EXP Forage-Hvy",
-       "niv": 35
+       "nom": "EXP FORAGE-HVY",
+       "niv": 32
       },
       {
        "slot": "magazine",
-       "nom": "40 Round Mag",
-       "niv": 17
+       "nom": "CHARGEUR DE 40 CARTOUCHES",
+       "niv": 6
       },
       {
        "slot": "ammunition",
-       "nom": "9mm Parabellum Frangible",
+       "nom": "MUNITIONS DÉCHIRANTES 9 MM PARABELLUM",
        "niv": 2
       },
       {
        "slot": "rearGrip",
-       "nom": "Matuzek Fire-Pro",
-       "niv": 39
+       "nom": "MATUZEK FIRE-PRO",
+       "niv": 38
       },
       {
        "slot": "stock",
-       "nom": "XRK Fury-8",
-       "niv": 34
+       "nom": "XRK FURY-8",
+       "niv": 30
       }
      ]
     }
@@ -1021,12 +1021,12 @@
       {
        "slot": "optic",
        "nom": "SLIMLINE ELITE",
-       "niv": 13
+       "niv": 12
       },
       {
        "slot": "muzzle",
        "nom": "BRYSON BULLHIDE 90",
-       "niv": 37
+       "niv": 36
       },
       {
        "slot": "underbarrel",
@@ -1036,12 +1036,12 @@
       {
        "slot": "stock",
        "nom": "HAEBANG STAL-W5",
-       "niv": 3
+       "niv": 2
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 6
+       "niv": 5
       }
      ]
     },
@@ -1062,7 +1062,7 @@
       {
        "slot": "stock",
        "nom": "SABOT VLK NVS-32",
-       "niv": 36
+       "niv": 35
       },
       {
        "slot": "laser",
@@ -1077,17 +1077,17 @@
       {
        "slot": "optic",
        "nom": "SLIMLINE ELITE",
-       "niv": 13
+       "niv": 12
       },
       {
        "slot": "muzzle",
        "nom": "BRYSON BULLHIDE 90",
-       "niv": 37
+       "niv": 36
       },
       {
        "slot": "barrel",
        "nom": "CANON ROCKFALL-900",
-       "niv": 5
+       "niv": 4
       },
       {
        "slot": "underbarrel",
@@ -1097,7 +1097,7 @@
       {
        "slot": "stock",
        "nom": "HAEBANG STAL-W5",
-       "niv": 3
+       "niv": 2
       }
      ]
     }
@@ -1418,27 +1418,27 @@
       {
        "slot": "optic",
        "nom": "SZ MICRO D-3",
-       "niv": 5
+       "niv": 4
       },
       {
        "slot": "barrel",
-       "nom": "HANBIT RK8 406.4MM",
-       "niv": 7
+       "nom": "HANBIT RK8 406 MM",
+       "niv": 6
       },
       {
        "slot": "ammunition",
        "nom": "MUNITIONS DÉCHIRANTES 5,56 OTAN",
-       "niv": 8
+       "niv": 7
       },
       {
        "slot": "stock",
        "nom": "CROSSE RÉTRACTABLE FR4",
-       "niv": 4
+       "niv": 3
       },
       {
        "slot": "laser",
        "nom": "XRK CLUTCH-LS",
-       "niv": 3
+       "niv": 2
       }
      ]
     },
@@ -1448,17 +1448,17 @@
       {
        "slot": "optic",
        "nom": "SZ PRIMA-4 POINT ROUGE",
-       "niv": 38
+       "niv": 37
       },
       {
        "slot": "barrel",
        "nom": "HAN 86 SILENCIEUX 413 MM",
-       "niv": 55
+       "niv": 56
       },
       {
        "slot": "underbarrel",
        "nom": "POIGNÉE FSS TAC90",
-       "niv": 54
+       "niv": 55
       },
       {
        "slot": "stock",
@@ -1488,17 +1488,17 @@
       {
        "slot": "optic",
        "nom": "ZLR TYPE C",
-       "niv": 14
+       "niv": 13
       },
       {
        "slot": "muzzle",
        "nom": "SAKIN OMEGA 13",
-       "niv": 13
+       "niv": 12
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 5
+       "niv": 4
       }
      ]
     },
@@ -1507,18 +1507,18 @@
      "acc": [
       {
        "slot": "muzzle",
-       "nom": "EXP FIRELITE 12",
-       "niv": 24
+       "nom": "EXP FIRELITE 12",
+       "niv": 23
       },
       {
        "slot": "stock",
        "nom": "TV XR-14 KILO",
-       "niv": 58
+       "niv": 57
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 5
+       "niv": 4
       }
      ]
     }
@@ -1613,12 +1613,12 @@
       },
       {
        "slot": "barrel",
-       "nom": "FTAC FIREBASE-70 15\"",
+       "nom": "FTAC MOD3-LK 15\"",
        "niv": 1
       },
       {
        "slot": "rearGrip",
-       "nom": "XRK AURA-5",
+       "nom": "XRK SINGULARITY-13",
        "niv": 7
       },
       {
@@ -1689,7 +1689,7 @@
       {
        "slot": "rearGrip",
        "nom": "POIGNÉE FJX S-TAC",
-       "niv": 43
+       "niv": 44
       },
       {
        "slot": "stock",
@@ -1714,27 +1714,27 @@
       {
        "slot": "optic",
        "nom": "SZ MICRO D-3",
-       "niv": 0
+       "niv": 10
       },
       {
        "slot": "muzzle",
        "nom": "EXP 450 RTL",
-       "niv": 0
+       "niv": 18
       },
       {
        "slot": "underbarrel",
-       "nom": "BRUEN RENEGADE GRIP",
-       "niv": 0
+       "nom": "POIGNÉE BRUEN RENEGADE",
+       "niv": 7
       },
       {
        "slot": "stock",
-       "nom": "DEMO BAR-7 STOCK",
-       "niv": 0
+       "nom": "CROSSE DEMO BAR-7",
+       "niv": 14
       },
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 0
+       "niv": 9
       }
      ]
     }
@@ -1759,7 +1759,7 @@
       {
        "slot": "muzzle",
        "nom": "IVANOV QR600",
-       "niv": 11
+       "niv": 12
       },
       {
        "slot": "barrel",
@@ -1785,27 +1785,27 @@
       {
        "slot": "optic",
        "nom": "IOTA-D",
-       "niv": 37
+       "niv": 38
       },
       {
        "slot": "muzzle",
        "nom": "CALIBRE 12 MONO",
-       "niv": 42
+       "niv": 43
       },
       {
        "slot": "barrel",
        "nom": "HAEBANG ET-9D 772MM",
-       "niv": 36
+       "niv": 37
       },
       {
        "slot": "stock",
        "nom": "FTAC RZRO STOCK",
-       "niv": 21
+       "niv": 22
       },
       {
        "slot": "laser",
        "nom": "SCHLAGER VISIV-5",
-       "niv": 26
+       "niv": 27
       }
      ]
     }
@@ -1825,27 +1825,27 @@
       {
        "slot": "optic",
        "nom": "FJX 708 PRO",
-       "niv": 49
+       "niv": 52
       },
       {
        "slot": "barrel",
        "nom": "BRUEN REAPER-X",
-       "niv": 20
+       "niv": 21
       },
       {
        "slot": "underbarrel",
-       "nom": "FSS TAC90 GRIP",
-       "niv": 4
+       "nom": "POIGNÉE FSS TAC90",
+       "niv": 3
       },
       {
        "slot": "rearGrip",
        "nom": "HANBIT WRAP 76",
-       "niv": 36
+       "niv": 37
       },
       {
        "slot": "laser",
        "nom": "SA LAZ-500",
-       "niv": 33
+       "niv": 34
       }
      ]
     }
@@ -1865,28 +1865,28 @@
      "acc": [
       {
        "slot": "optic",
-       "nom": "SZ PRIMA-4 DOT",
-       "niv": 0
+       "nom": "SZ PRIMA-4 POINT ROUGE",
+       "niv": 15
       },
       {
        "slot": "muzzle",
-       "nom": "OCTA-63 COMP",
-       "niv": 0
+       "nom": "COMPENSATEUR OCTA-63",
+       "niv": 11
       },
       {
        "slot": "barrel",
        "nom": "BRYSON LONGHORN 20\"",
-       "niv": 0
+       "niv": 34
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR DE 30 CARTOUCHES",
-       "niv": 0
+       "niv": 9
       },
       {
        "slot": "ammunition",
-       "nom": "6.8 WRATH FRANGIBLE",
-       "niv": 0
+       "nom": "MUNITIONS DÉCHIRANTES 6,8 WRATH",
+       "niv": 41
       }
      ]
     },
@@ -1895,28 +1895,28 @@
      "acc": [
       {
        "slot": "optic",
-       "nom": "SZ PRIMA-4 DOT",
-       "niv": 0
+       "nom": "SZ PRIMA-4 POINT ROUGE",
+       "niv": 15
       },
       {
        "slot": "muzzle",
-       "nom": "OCTA-63 COMP",
-       "niv": 0
+       "nom": "COMPENSATEUR OCTA-63",
+       "niv": 11
       },
       {
        "slot": "barrel",
        "nom": "BRYSON LONGHORN 20\"",
-       "niv": 0
+       "niv": 34
       },
       {
        "slot": "magazine",
        "nom": "CHARGEUR DE 30 CARTOUCHES",
-       "niv": 0
+       "niv": 9
       },
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 0
+       "niv": 5
       }
      ]
     }
@@ -1932,27 +1932,27 @@
    "builds": [
     {
      "style": "APEX",
-     "apex": "SIGNAL 50 INFERNO",
+     "apex": "SIGNAL INFERNO",
      "acc": [
       {
        "slot": "muzzle",
        "nom": "FSS MOODKILLER",
-       "niv": 33
+       "niv": 32
       },
       {
        "slot": "barrel",
        "nom": "TV ICARUS 50 24,5\"",
-       "niv": 61
+       "niv": 56
       },
       {
        "slot": "rearGrip",
        "nom": "GL ZERO DROP 6",
-       "niv": 66
+       "niv": 62
       },
       {
        "slot": "stock",
        "nom": "CRONEN SN-PAD50",
-       "niv": 26
+       "niv": 27
       },
       {
        "slot": "laser",
@@ -1977,7 +1977,7 @@
       {
        "slot": "muzzle",
        "nom": "CHOKE WX-600",
-       "niv": 43
+       "niv": 44
       },
       {
        "slot": "barrel",
@@ -1997,7 +1997,7 @@
       {
        "slot": "laser",
        "nom": "SZ GEN.6 PEQ",
-       "niv": 36
+       "niv": 37
       }
      ]
     }
@@ -2013,27 +2013,27 @@
    "builds": [
     {
      "style": "APEX",
-     "apex": "Krait P68 Commando",
+     "apex": "KRAIT P68 COMMANDO",
      "acc": [
       {
        "slot": "muzzle",
-       "nom": "SFO Proto-33",
-       "niv": 25
+       "nom": "SFO PROTO-33",
+       "niv": 28
       },
       {
        "slot": "barrel",
        "nom": "XRK DOC-40 6\"",
-       "niv": 21
+       "niv": 23
       },
       {
        "slot": "rearGrip",
-       "nom": "Magtac .45",
-       "niv": 5
+       "nom": "MAGTAC .45",
+       "niv": 4
       },
       {
        "slot": "laser",
        "nom": "GW 700-V",
-       "niv": 18
+       "niv": 20
       }
      ]
     }
@@ -2053,22 +2053,22 @@
       {
        "slot": "muzzle",
        "nom": "TA SVG-50K",
-       "niv": 2
+       "niv": 1
       },
       {
        "slot": "magazine",
-       "nom": "14 Round Mag",
+       "nom": "CHARGEUR DE 14 CARTOUCHES",
        "niv": 9
       },
       {
        "slot": "rearGrip",
-       "nom": "TT Bulkkot Grip",
-       "niv": 39
+       "nom": "POIGNÉE TT BULKKOT",
+       "niv": 30
       },
       {
        "slot": "laser",
        "nom": "GW 700-V",
-       "niv": 36
+       "niv": 33
       }
      ]
     }
@@ -2084,27 +2084,27 @@
    "builds": [
     {
      "style": "APEX",
-     "apex": "Sang Breach",
+     "apex": "SANG BRÈCHE",
      "acc": [
       {
        "slot": "optic",
-       "nom": "Z-Dot 9",
-       "niv": 8
+       "nom": "Z-DOT 9",
+       "niv": 7
       },
       {
        "slot": "muzzle",
-       "nom": "Expedite Drill L4",
+       "nom": "EXPEDITE DRILL L4",
        "niv": 23
       },
       {
        "slot": "barrel",
-       "nom": "TT CP-9mm Barrel",
-       "niv": 6
+       "nom": "CANON TT CP-9 MM",
+       "niv": 5
       },
       {
        "slot": "magazine",
-       "nom": "17 Round Mag",
-       "niv": 5
+       "nom": "CHARGEUR DE 17 CARTOUCHES",
+       "niv": 4
       }
      ]
     }
@@ -2123,22 +2123,22 @@
      "acc": [
       {
        "slot": "muzzle",
-       "nom": "Matuzek H357-M Comp",
-       "niv": 2
+       "nom": "COMPENSATEUR MATUZEK H357-M",
+       "niv": 1
       },
       {
        "slot": "barrel",
-       "nom": "Bryson Snub 2",
+       "nom": "BRYSON SNUB 2\"",
        "niv": 15
       },
       {
        "slot": "magazine",
-       "nom": "Mojave Speed Cylinder",
-       "niv": 9
+       "nom": "BARILLET RAPIDE MOJAVE",
+       "niv": 8
       },
       {
        "slot": "rearGrip",
-       "nom": "CP37 Grip",
+       "nom": "POIGNÉE CP37",
        "niv": 35
       }
      ]
