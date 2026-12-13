@@ -611,3 +611,10 @@ select{border:1px solid var(--edge);border-radius:10px;background:rgba(8,12,48,.
 .bdl{font-size:.9rem;display:flex;flex-wrap:wrap;gap:4px 6px;align-items:baseline}
 .bdl b{color:var(--mute);font-weight:600;margin-right:4px}
 .etoiles{color:var(--accent);letter-spacing:-1px}
+
+/* mobile : rien ne dépasse de l'écran */
+.ab{grid-template-columns:3.8rem minmax(0,1fr)}
+.ab .pt{white-space:nowrap}
+.tipbody{grid-template-columns:minmax(0,1fr)}
+.tipbody table{display:block;max-width:100%;overflow-x:auto}
+.tipbody li,.flow .box{overflow-wrap:anywhere}

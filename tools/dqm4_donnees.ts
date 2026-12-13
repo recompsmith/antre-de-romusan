@@ -19,7 +19,10 @@ function apprentissages(root: Element | null | undefined): Appr {
     const td = [...(tr as Element).querySelectorAll("td")] as Element[];
     const pts = +txt(td[0]); if (!(pts >= 0) || !td[1]) continue;
     const lien = td[1].querySelector('a[href*="/abilities/"]');
-    l.push([pts, lien ? slug(lien.getAttribute("href")) : null, lien ? "" : txt(td[1].querySelector("div") ?? td[1])]);
+    // « Automédication » + étiquette « Attribut » dans deux éléments voisins → « Automédication (attribut) »
+    const parts = ([...((td[1].querySelector("div") ?? td[1]).children)] as Element[]).map((x) => txt(x)).filter(Boolean);
+    const texte = parts.length > 1 ? `${parts[0]} (${parts.slice(1).join(", ").toLowerCase()})` : txt(td[1].querySelector("div") ?? td[1]);
+    l.push([pts, lien ? slug(lien.getAttribute("href")) : null, lien ? "" : texte]);
   }
   if (l.length) return l;
   // fiche monstre : liste « 3 SP Souffle de feu … »
