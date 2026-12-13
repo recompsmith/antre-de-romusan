@@ -378,23 +378,27 @@ function renderTal(){
       var hay=norm([t.n,t.al||"",t.e].concat(t.r.map(function(r){return r[1]})).concat(ids.map(function(i){return byId[i].n})).join(" "));
       if(hay.indexOf(q)<0)return;
     }
-    n++;var op=!!tlOpen[t.e];
-    var chips=ids.slice(0,op?999:8).map(function(i){var h=!!own[i];return '<button type="button" class="par'+(h?" have":"")+'" data-go="'+esc(i)+'">'+(h?'<span class="ck">✓ </span>':'')+sprite(i,24)+esc(byId[i].n)+'</button>'}).join("");
-    if(!op&&ids.length>8)chips+='<span class="none">+ '+(ids.length-8)+' autres</span>';
-    var rows=t.r.length?'<table><tr><th>Pts</th><th>Aptitude</th><th>Effet</th></tr>'+t.r.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+esc(r[1])+'</td><td>'+esc(r[2]||"")+'</td></tr>'}).join("")+'</table>':'';
-    out.push('<article class="tl'+(op?" op":"")+'"><h3>'+esc(t.n)+(t.ok?'<span class="ok" title="Nom officiel du wiki">officiel</span>':'')+'<span class="en">'+esc(t.e)+(t.al?' · aussi « '+esc(t.al)+' »':'')+'</span></h3>'+
-      (ids.length?'<div class="mons">'+chips+'</div>':'<p class="none">'+(t.eg?'Aucun monstre naturellement, mais disponible dans les œufs dorés.':'Aucun monstre ne l\'a naturellement (il s\'obtient autrement).')+'</p>')+
-      (op?rows:'')+
-      '<button type="button" class="tgl" data-tl="'+esc(t.e)+'">'+(op?'Réduire':'Voir les '+t.r.length+' aptitudes')+'</button></article>');
+    n++;out.push(talCard(t,ids));
   });
   document.getElementById("tl-count").textContent=n+" talent"+(n>1?"s":"");
   document.getElementById("tl-body").innerHTML=out.join("")||'<p class="none">Aucun résultat.</p>';
+}
+function talCard(t,ids){
+    var op=!!tlOpen[t.e];
+    var chips=ids.slice(0,op?999:8).map(function(i){var h=!!own[i];return '<button type="button" class="par'+(h?" have":"")+'" data-go="'+esc(i)+'">'+(h?'<span class="ck">✓ </span>':'')+sprite(i,24)+esc(byId[i].n)+'</button>'}).join("");
+    if(!op&&ids.length>8)chips+='<span class="none">+ '+(ids.length-8)+' autres</span>';
+    var rows=t.r.length?'<table><tr><th>Pts</th><th>Aptitude</th><th>Effet</th></tr>'+t.r.map(function(r){return '<tr><td>'+r[0]+'</td><td>'+esc(r[1])+'</td><td>'+esc(r[2]||"")+'</td></tr>'}).join("")+'</table>':'';
+    return '<article class="tl'+(op?" op":"")+'"><h3>'+esc(t.n)+(t.ok?'<span class="ok" title="Nom officiel du wiki">officiel</span>':'')+'<span class="en">'+esc(t.e)+(t.al?' · aussi « '+esc(t.al)+' »':'')+'</span></h3>'+
+      (ids.length?'<div class="mons">'+chips+'</div>':'<p class="none">'+(t.eg?'Aucun monstre naturellement, mais disponible dans les œufs dorés.':'Aucun monstre ne l\'a naturellement (il s\'obtient autrement).')+'</p>')+
+      (op?rows:'')+
+      '<button type="button" class="tgl" data-tl="'+esc(t.e)+'">'+(op?'Réduire':'Voir les '+t.r.length+' aptitudes')+'</button></article>';
 }
 (function(){
   var b=document.getElementById("tl-body"),qi=document.getElementById("tlq"),tm=null;
   b.addEventListener("click",function(e){
     var g=e.target.closest("[data-go]");if(g){goTo(g.getAttribute("data-go"));return}
-    var t=e.target.closest("[data-tl]");if(t){var k=t.getAttribute("data-tl");tlOpen[k]=!tlOpen[k];renderTal()}
+    var t=e.target.closest("[data-tl]");if(t){var k=t.getAttribute("data-tl");tlOpen[k]=!tlOpen[k];
+      var w=W.filter(function(x){return x.e===k})[0];if(w)t.closest("article").outerHTML=talCard(w,talMons[k]||[]);} // seulement la carte touchée
   });
   qi.addEventListener("input",function(){clearTimeout(tm);tm=setTimeout(renderTal,150)});
   document.getElementById("tl-mine").addEventListener("click",function(){tlMine=!tlMine;this.setAttribute("aria-pressed",tlMine?"true":"false");renderTal()});
