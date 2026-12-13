@@ -381,8 +381,13 @@ function renderTal(){
     n++;out.push(talCard(t,ids));
   });
   document.getElementById("tl-count").textContent=n+" talent"+(n>1?"s":"");
-  document.getElementById("tl-body").innerHTML=out.join("")||'<p class="none">Aucun résultat.</p>';
+  // affichage par paquets : l'écran répond tout de suite, même sur un téléphone lent
+  var body=document.getElementById("tl-body"),tok=++talTok,i=30;
+  body.innerHTML=out.slice(0,i).join("")||'<p class="none">Aucun résultat.</p>';
+  function suite(){if(tok!==talTok||i>=out.length)return;body.insertAdjacentHTML("beforeend",out.slice(i,i+40).join(""));i+=40;setTimeout(suite,16)}
+  setTimeout(suite,16);
 }
+var talTok=0;
 function talCard(t,ids){
     var op=!!tlOpen[t.e];
     var chips=ids.slice(0,op?999:8).map(function(i){var h=!!own[i];return '<button type="button" class="par'+(h?" have":"")+'" data-go="'+esc(i)+'">'+(h?'<span class="ck">✓ </span>':'')+sprite(i,24)+esc(byId[i].n)+'</button>'}).join("");
