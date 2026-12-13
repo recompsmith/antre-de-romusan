@@ -1,0 +1,53 @@
+[
+ {
+  "nom": "arbre-fletri",
+  "seeds": [
+   501,
+   502
+  ],
+  "prompt": "Wide cinematic fantasy illustration, bright colorful anime style with clean ink outlines. A colossal ancient world tree, half withered with grey cracked bark and bare branches, half still alive with glowing emerald leaves, rising above a vast withered forest of pale dead trees under a twilight sky of violet and gold. Glowing green motes and seeds of light floating upward, giant roots crossing the land, a winding path with tiny lanterns. Melancholic but hopeful, rich colors, darker lower area for text overlay. No people, no text, no logo.",
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "nom": "foret-fletrie",
+  "seeds": [
+   511,
+   512
+  ],
+  "prompt": "Wide cinematic fantasy illustration, colorful anime style with ink outlines. Interior of a withered enchanted forest at dusk: twisted leafless trees with silver bark, drifting dry leaves, a few patches of glowing turquoise flowers and sprouts coming back to life, cute original fantasy monster silhouettes peeking between roots (a round blob creature, a small winged dragon, a mushroom creature), soft god rays in amber and lilac. Dark lower edge for text overlay. No people, no text, no logo.",
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "nom": "royaume-ruines",
+  "seeds": [
+   521,
+   522
+  ],
+  "prompt": "Wide cinematic fantasy illustration, vivid anime style with clean outlines. A ruined kingdom overgrown by giant withered roots: crumbling white stone castle towers and arches wrapped in dry vines, a huge dead tree crown above them, a sunset sky in rose and indigo, small floating islands, glowing green life sprouting from cracks. Dark lower area for text overlay. No people, no text, no logo.",
+  "w": 1344,
+  "h": 768
+ },
+ {
+  "nom": "icone",
+  "seeds": [
+   531,
+   532,
+   533
+  ],
+  "w": 768,
+  "h": 768,
+  "prompt": "A single game app icon emblem, centered on a plain dark purple background: a small stylized tree, its left half withered grey with bare twigs and its right half sprouting bright glowing green leaves, inside a golden circular frame. Bold simple shapes, flat vector style, strong contrast, readable at small size. No text, no letters, no logo."
+ },
+ {
+  "nom": "icone-pousse",
+  "seeds": [
+   541,
+   542
+  ],
+  "w": 768,
+  "h": 768,
+  "prompt": "A single game app icon emblem, centered on a plain dark teal background: a glowing green sprout with two leaves growing out of a cracked dry brown seed, small golden sparkles around, simple bold flat vector style, thick outlines, readable at small size. No text, no letters, no logo."
+ }
+]

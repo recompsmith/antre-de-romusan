@@ -1,21 +1,21 @@
 // Génère des propositions de fond avec FLUX.1 schnell via l'API HTTP de ComfyUI (http://127.0.0.1:8188).
 // Usage : deno run -A tools/flux_gen.ts <fichier-prompts.json> <dossier-sortie>
-// Le fichier de prompts est une liste de { "nom": "...", "prompt": "...", "seeds": [1, 2] }.
+// Le fichier de prompts est une liste de { "nom": "...", "prompt": "...", "seeds": [1, 2], "w"?: 1024, "h"?: 1024 }.
 const API = Deno.env.get("COMFY") ?? "http://127.0.0.1:8188";
 const [promptFile, outDir] = Deno.args;
 if (!promptFile || !outDir) throw new Error("usage : flux_gen.ts <prompts.json> <dossier>");
-const jobs: { nom: string; prompt: string; seeds: number[] }[] = JSON.parse(await Deno.readTextFile(promptFile));
+const jobs: { nom: string; prompt: string; seeds: number[]; w?: number; h?: number }[] = JSON.parse(await Deno.readTextFile(promptFile));
 await Deno.mkdir(outDir, { recursive: true });
 
 // 1920 x 1088 : multiple de 16, recadré en 1920 x 1080 par le CSS (background-size: cover).
-function workflow(text: string, seed: number, prefix: string) {
+function workflow(text: string, seed: number, prefix: string, w = 1920, h = 1088) {
   return {
     unet: { class_type: "UNETLoader", inputs: { unet_name: "flux1-schnell.safetensors", weight_dtype: "fp8_e4m3fn" } },
     clip: { class_type: "DualCLIPLoader", inputs: { clip_name1: "t5xxl_fp16.safetensors", clip_name2: "clip_l.safetensors", type: "flux" } },
     vae: { class_type: "VAELoader", inputs: { vae_name: "ae.safetensors" } },
     pos: { class_type: "CLIPTextEncode", inputs: { text, clip: ["clip", 0] } },
     neg: { class_type: "CLIPTextEncode", inputs: { text: "", clip: ["clip", 0] } },
-    lat: { class_type: "EmptySD3LatentImage", inputs: { width: 1920, height: 1088, batch_size: 1 } },
+    lat: { class_type: "EmptySD3LatentImage", inputs: { width: w, height: h, batch_size: 1 } },
     ks: {
       class_type: "KSampler",
       inputs: { model: ["unet", 0], positive: ["pos", 0], negative: ["neg", 0], latent_image: ["lat", 0],
@@ -28,9 +28,10 @@ function workflow(text: string, seed: number, prefix: string) {
 
 for (const job of jobs) {
   for (const seed of job.seeds) {
+    try { await Deno.stat(`${outDir}/${job.nom}-${seed}.png`); continue; } catch { /* pas encore faite */ }
     const t0 = Date.now();
     const r = await fetch(`${API}/prompt`, { method: "POST", headers: { "content-type": "application/json" },
-      body: JSON.stringify({ prompt: workflow(job.prompt, seed, `site-jeux/${job.nom}`) }) });
+      body: JSON.stringify({ prompt: workflow(job.prompt, seed, `site-jeux/${job.nom}`, job.w, job.h) }) });
     if (!r.ok) throw new Error(`${job.nom} : ${r.status} ${await r.text()}`);
     const { prompt_id } = await r.json();
     let out;

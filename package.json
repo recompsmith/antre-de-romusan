@@ -4,11 +4,12 @@
   "type": "commonjs",
   "scripts": {
     "dev": "vite",
-    "build": "JEU=accueil vite build && vite build && JEU=mw4 vite build",
+    "build": "JEU=accueil vite build && vite build && JEU=mw4 vite build && JEU=dqm4 vite build",
     "dev:mw4": "JEU=mw4 vite",
+    "dev:dqm4": "JEU=dqm4 vite",
     "succes": "deno run -A succes/main.ts",
     "build:succes": "deno compile -A --no-terminal --no-npm --exclude node_modules --include succes/fiches --include succes/scan.ps1 --include succes/icone-256.png --icon succes/icone.ico --output dist/Succes-Steam.exe succes/main.ts",
-    "test": "deno run -A tests/t5.js && deno run -A tests/t7.js && deno run -A tests/t9.js && deno run -A tests/t14.js && deno run -A tests/t21.js"
+    "test": "deno run -A tests/t5.js && deno run -A tests/t7.js && deno run -A tests/t9.js && deno run -A tests/t14.js && deno run -A tests/t21.js && deno run -A tests/t22.js"
   },
   "devDependencies": {
     "playwright": "^1.50.0",

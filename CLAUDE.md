@@ -3,6 +3,7 @@
 Projet de Romuald (francophone). Le site s'appelle « L'antre de Romusan ». Il regroupe, par jeu, les astuces et outils que les autres sites donnent mal ou pas du tout. Un dossier par jeu, et la racine du site est la page d'accueil :
 - `/` : accueil (une carte par jeu) ;
 - `/dqm3/` : Dragon Quest Monsters : Le Prince des Ténèbres ;
+- `/dqm4/` : Dragon Quest Monsters : Le royaume de Boisflétri (sorti le 03/12/2026) ;
 - `/mw4/` : Call of Duty: Modern Warfare 4.
 Chaque page de jeu a la pastille « L'antre de Romusan » (lien vers l'accueil) et un sélecteur de jeu, avec des liens absolus vers https://recompsmith.github.io/antre-de-romusan/… (ils marchent aussi dans l'artifact).
 
@@ -10,6 +11,7 @@ Chaque page de jeu a la pastille « L'antre de Romusan » (lien vers l'accueil) 
 - Tout le texte du site est en **français**. Utiliser les **noms officiels français du jeu** (wiki wikidragonquest.fr, exports HTML/JSON fournis par Romuald). Le wiki bloque les robots : ne pas contourner, demander les exports.
 - Les règles de jeu non confirmées sont signalées « à confirmer » dans le site.
 - Ne pas copier de captures ni de textes d'autres sites (droits d'auteur). Citer les sources avec lien. Pas d'illustrations officielles des jeux : les fonds sont originaux.
+- Exception voulue par Romuald : la page DQM4 reprend les données du wiki GameWith (noms FR, stats, recettes, talents, attributs, lieux, icônes), créditées en pied de page et dans l'onglet Synthèse. MeowDB interdit les robots sans autorisation écrite : ne pas l'utiliser.
 - Exception voulue par Romuald : la page MW4 reprend la tier list et les classes (accessoires, niveaux) de wzstats.gg, avec un lien vers la page d'origine sur chaque arme. Ne pas reprendre leurs textes ni leurs articles.
 - Répondre en français, sobrement, résultat d'abord.
 
@@ -32,7 +34,8 @@ Chaque page de jeu a la pastille « L'antre de Romusan » (lien vers l'accueil) 
 - DQM3 existe aussi comme artifact Claude (https://claude.ai/artifact/J9V6qUXhNybjy5iAnWCRFg), publié depuis `dist/carnet.html`.
 - MW4, onglets : Armes (triées par tier, filtre par catégorie, classes avec accessoires et niveaux, lien source), Veille méta.
 - Animations CSS désactivées si `prefers-reduced-motion`.
-- Fonds FLUX.1 schnell : ComfyUI dans `J:\Outil\IA\ComfyUI_windows_portable` (lancer `python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build`), puis `deno run -A tools/flux_gen.ts <prompts.json> <dossier>`. Modèle chargé en fp8 (16 Go de VRAM). Pas de personnages ni de logos officiels dans les prompts. Propositions dans `assets/<jeu>/propositions/` (non versionné).
+- DQM4 : `tools/dqm4_aspirer.ts` remplit `brut/dqm4/` (non versionné) avec les pages GameWith, une page toutes les 3 s, jamais deux fois (arguments = pages précises, ex. `/fr/articles/eggs`) ; `tools/dqm4_sprite.ts` télécharge les icônes et fait `assets/dqm4/sprite.webp` ; `tools/dqm4_donnees.ts` construit hors ligne `src/dqm4/data.json` au format DQM3 (familles Gluant, Dragon, Naturel, Bête, Matière, Démon, Zombie, ??? ; parent `famille-rang` ou `famille-any`). `src/dqm4/main.js` = code DQM3 adapté + onglet Traduction : corrections dans le navigateur (localStorage `dqm4-trad-v1`), export JSON ; les corrections validées par Romuald vont dans `src/dqm4/trad.json` (`{"M":{id:nom},"K"|"A"|"T"|"I":{clé anglaise:nom},"P":{lieu:nom}}`). Test : t22.
+- Fonds FLUX.1 schnell : ComfyUI dans `J:\Outil\IA\ComfyUI_windows_portable` (lancer `python_embeded\python.exe -s ComfyUI\main.py --windows-standalone-build`), puis `deno run -A tools/flux_gen.ts <prompts.json> <dossier>`. Modèle chargé en fp8. Sous le garde-fou (`claude-service\\guard.bat --label comfyui-flux -- python.exe -s ComfyUI\\main.py --windows-standalone-build --fast-disk --disable-pinned-memory --cache-none`), le chargement par défaut plante (hostbuf) et le classique dépasse 16 Go : générer en 1344×768 (1920×1088 sature au décodage), agrandir ensuite avec `claude-service\\upscale.bat` si besoin. Éteindre ComfyUI après validation des visuels par Romuald. Pas de personnages ni de logos officiels dans les prompts. Propositions dans `assets/<jeu>/propositions/` (non versionné).
 
 ## Prévu
 - Ajouter d'autres jeux : un dossier `src/<jeu>/`, une entrée dans `SORTIES`, une carte sur l'accueil et un lien dans le sélecteur de chaque page.

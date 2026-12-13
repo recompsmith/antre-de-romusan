@@ -3,3 +3,4 @@ dist/
 *.bak
 assets/*/propositions/
 veille/
+brut/

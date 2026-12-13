@@ -1,0 +1,20 @@
+// DQM4 (Le royaume de Boisflétri) : liste, fiche d'un monstre, synthèse, talents, traduction corrigée et gardée.
+const FILE=require('url').pathToFileURL(require('path').resolve('dist/dqm4.html')).href;
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch({});
+const p=await b.newPage({viewport:{width:1100,height:900}});const e=[];p.on('pageerror',x=>e.push(x.message));
+await p.goto(FILE);await p.waitForTimeout(500);
+console.log('monstres',await p.locator('.mon').count(),'|',await p.textContent('#cnt'));
+await p.fill('#q','Zenzard');await p.waitForTimeout(300);
+await p.locator('.mon .more').first().click();await p.waitForTimeout(200);
+console.log('fiche',(await p.locator('.mon .detail').first().innerText()).replace(/\s+/g,' ').slice(0,300));
+await p.screenshot({path:'dist/dqm4_fiche.png'});
+await p.click('#tab-syn');await p.fill('#pa','Zenzard');await p.waitForTimeout(300);
+console.log('fusions avec Zenzard',await p.locator('#fuse-out .srow, #fuse-out .ccard, #fuse-out .do').count());
+await p.click('#tab-tal');await p.waitForTimeout(300);
+console.log('talents',(await p.textContent('#tl-count')));
+await p.click('#tab-tr');await p.fill('#tr-q','Zenzard');await p.waitForTimeout(200);
+const inp=p.locator('#tr-list input').first();await inp.fill('Zenzard corrigé');await inp.dispatchEvent('change');await p.waitForTimeout(200);
+await p.reload();await p.waitForTimeout(400);await p.fill('#q','Zenzard corrigé');await p.waitForTimeout(300);
+console.log('après correction',await p.locator('.mon .nm').first().textContent());
+console.log(e);await b.close();})();

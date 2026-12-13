@@ -16,6 +16,7 @@ const SORTIES = {
   accueil: ['dist/accueil.html', 'docs/index.html'],
   dqm3: ['dist/carnet.html', 'docs/dqm3/index.html'],
   mw4: ['dist/mw4.html', 'docs/mw4/index.html'],
+  dqm4: ['dist/dqm4.html', 'docs/dqm4/index.html'],
 };
 
 export default defineConfig({

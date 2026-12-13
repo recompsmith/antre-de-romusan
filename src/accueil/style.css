@@ -26,6 +26,9 @@ body{margin:0;min-height:100vh;color:var(--ink);font-family:"Inter",system-ui,-a
 .desc{color:var(--mute);font-size:.92rem}
 .dqm3 .img{background-image:url(../../assets/accueil/dqm3.webp)}
 .mw4 .img{background-image:url(../../assets/accueil/mw4.webp)}
+.dqm4 .img{background-image:url(../../assets/accueil/dqm4.webp)}
+.dqm4{--c:#9be05a}
+.dqm4 .titre{font-family:"Cinzel",serif;color:#b9ec7a}
 .dqm3{--c:var(--or)}
 .dqm3 .titre{font-family:"Cinzel",serif;color:var(--or)}
 .mw4{--c:#ff8a1f;background:rgba(12,17,24,.85)}

@@ -1,9 +1,15 @@
 {
   "version": "5",
   "specifiers": {
+    "jsr:@b-fuze/deno-dom@0.1.48": "0.1.48",
     "npm:playwright@^1.50.0": "1.64.1",
     "npm:vite-plugin-singlefile@^2.2.0": "2.3.3_vite@6.4.4",
     "npm:vite@^6.3.5": "6.4.4"
+  },
+  "jsr": {
+    "@b-fuze/deno-dom@0.1.48": {
+      "integrity": "bf5b591aef2e9e9c59adfcbb93a9ecd45bab5b7c8263625beafa5c8f1662e7da"
+    }
   },
   "npm": {
     "@esbuild/aix-ppc64@0.25.12": {
