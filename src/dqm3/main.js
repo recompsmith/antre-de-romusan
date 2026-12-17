@@ -1,5 +1,6 @@
 import D from './data.json';
 import './style.css';
+import { synchro } from '../commun/synchro.js';
 
 (function(){
 "use strict";
@@ -48,9 +49,10 @@ M.forEach(function(m){
 var own={},fnd={};
 var LS="dqm3-carnet-v1";
 function lsRead(){try{var v=localStorage.getItem(LS);return v?JSON.parse(v):null}catch(e){return null}}
-function lsWrite(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
+function lsWrite(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}sync.marque(LS)}
 function setFrom(o){own={};fnd={};if(!o)return;(o.o||[]).forEach(function(id){if(byId[id])own[id]=1});(o.f||[]).forEach(function(id){if(byId[id])fnd[id]=1})}
 function snapshotObj(){return {o:Object.keys(own).sort(),f:Object.keys(fnd).sort()}}
+var sync=synchro({cles:[LS],apres:function(){location.reload()}});
 setFrom(lsRead());
 
 var ref=null,saveTimer=null;

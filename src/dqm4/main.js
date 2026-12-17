@@ -1,6 +1,7 @@
 import D from './data.json';
 import TRAD from './trad.json';
 import './style.css';
+import { synchro } from '../commun/synchro.js';
 
 (function(){
 "use strict";
@@ -71,9 +72,10 @@ M.forEach(function(m){
 var own={},fnd={};
 var LS="dqm4-carnet-v1";
 function lsRead(){try{var v=localStorage.getItem(LS);return v?JSON.parse(v):null}catch(e){return null}}
-function lsWrite(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}}
+function lsWrite(o){try{localStorage.setItem(LS,JSON.stringify(o))}catch(e){}sync.marque(LS)}
 function setFrom(o){own={};fnd={};if(!o)return;(o.o||[]).forEach(function(id){if(byId[id])own[id]=1});(o.f||[]).forEach(function(id){if(byId[id])fnd[id]=1})}
 function snapshotObj(){return {o:Object.keys(own).sort(),f:Object.keys(fnd).sort()}}
+var sync=synchro({cles:[LS,TRK],apres:function(){location.reload()}});
 setFrom(lsRead());
 
 var ref=null,saveTimer=null;
@@ -396,7 +398,7 @@ function showView(v){
 
 /* ---- traduction ---- */
 function trSuspect(e){var v=trCur(e);return (e.en&&v===e.en)||/[\u3040-\u30ff\u4e00-\u9fff\uac00-\ud7af]/.test(v)}
-function trSave(){try{localStorage.setItem(TRK,JSON.stringify(trLoc))}catch(e){}}
+function trSave(){try{localStorage.setItem(TRK,JSON.stringify(trLoc))}catch(e){}sync.marque(TRK)}
 var trT="",trQ="",trSus=false,trLim=150;
 function renderTr(){
   var q=norm(trQ),l=trEntries.filter(function(e){

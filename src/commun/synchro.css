@@ -1,0 +1,12 @@
+.sync-btn{width:fit-content;justify-self:start;font:inherit;font-size:.85rem;margin-left:8px;padding:3px 10px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.sync-btn:hover{background:var(--panel2)}
+.sync-dlg{max-width:min(520px,calc(100vw - 24px));background:#0b1660;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+.sync-dlg::backdrop{background:rgba(0,0,0,.6)}
+.sync-dlg h2{margin:0 0 8px;font-size:1.15rem}
+.sync-dlg p,.sync-dlg li{color:var(--mute);overflow-wrap:anywhere}
+.sync-dlg a{color:var(--accent)}
+.sync-dlg label{display:grid;gap:4px;margin:10px 0}
+.sync-dlg input{font:inherit;padding:6px 8px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);width:100%;box-sizing:border-box}
+.sync-act{display:flex;flex-wrap:wrap;gap:8px}
+.sync-act button{font:inherit;padding:6px 12px;border-radius:8px;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer}
+.sync-act .sync-ok{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
