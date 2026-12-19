@@ -54,6 +54,7 @@
     <button type="button" role="tab" id="tab-carnet" aria-selected="true" data-view="carnet">Carnet</button>
     <button type="button" role="tab" id="tab-syn" aria-selected="false" data-view="syn">Synthèse</button>
     <button type="button" role="tab" id="tab-tal" aria-selected="false" data-view="tal">Talents</button>
+    <button type="button" role="tab" id="tab-tier" aria-selected="false" data-view="tier">Tier list</button>
     <button type="button" role="tab" id="tab-tips" aria-selected="false" data-view="tips">Astuces</button>
     <button type="button" role="tab" id="tab-tr" aria-selected="false" data-view="tr">Traduction</button>
   </nav>
@@ -144,6 +145,12 @@
     <div class="searchbar"><div class="sbox"><input id="tlq" type="search" autocomplete="off" placeholder="Talent, aptitude, monstre…" aria-label="Rechercher un talent"></div></div>
     <div class="tl-bar"><button type="button" class="chip" id="tl-mine" aria-pressed="false">Avec mes monstres</button><span id="tl-count" class="tl-count"></span></div>
     <div id="tl-body"></div>
+  </section>
+  <section id="view-tier" hidden aria-labelledby="tab-tier">
+    <div class="tl-bar" id="ti-modes"></div>
+    <div class="tl-bar" id="ti-filtres"></div>
+    <div id="ti-body"></div>
+    <p class="ti-src">Classements, rôles et équipes : <a href="https://gamewith.ai/dragon-quest-monsters-the-withered-world/fr/tier-list" target="_blank" rel="noopener">tier list GameWith</a> et <a href="https://gamewith.ai/dragon-quest-monsters-the-withered-world/fr/articles/best-teams" target="_blank" rel="noopener">meilleures équipes GameWith</a> (avis de leurs rédacteurs, mis à jour chaque mois ici). Touche un monstre pour voir sa fiche.</p>
   </section>
   <section id="view-tips" hidden aria-labelledby="tab-tips"><div id="tips-body"></div></section>
   <section id="view-tr" hidden aria-labelledby="tab-tr">

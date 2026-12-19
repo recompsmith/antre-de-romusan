@@ -621,3 +621,16 @@ select{border:1px solid var(--edge);border-radius:10px;background:rgba(8,12,48,.
 
 /* talents : pas de calcul d’affichage pour les cartes hors écran (mobile) */
 #tl-body article.tl{content-visibility:auto;contain-intrinsic-size:auto 160px}
+
+/* tier list */
+.ti-row{display:grid;grid-template-columns:2.6rem minmax(0,1fr);gap:10px;align-items:start;background:rgba(6,9,40,.8);border:1px solid var(--edge,var(--line));border-radius:14px;padding:10px;margin:8px 0}
+.ti-t{display:grid;place-items:center;height:2.6rem;border-radius:10px;font:800 1.4rem Sora,sans-serif;background:var(--panel2);color:var(--ink)}
+.ti-S{background:#e5484d}.ti-A{background:#f08c2e;color:#1b1400}.ti-B{background:#ffd84a;color:#1b1400}.ti-C{background:#58c46b;color:#0c1a00}.ti-D,.ti-E{background:#4a9ff0}
+.ti-m{align-items:center;text-align:left}
+.ti-m > span:last-child{display:grid;line-height:1.2}
+.ti-m small{color:var(--mute);font-size:.75rem}
+.ti-g{margin:10px 0 4px;color:var(--mute);font-size:.85rem}
+.ti-intro,.ti-src{color:var(--mute);font-size:.88rem}
+.ti-sep{color:var(--mute);font-size:.85rem}
+#ti-body .mons{display:flex;flex-wrap:wrap;gap:6px}
+#ti-body .tl{margin:8px 0}

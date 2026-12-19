@@ -37,6 +37,8 @@ if (Deno.args.length) {
 // Listes (FR et EN) puis fiches détaillées tirées du plan du site français.
 const listes = ["monsters", "talents", "traits", "abilities", "items", "map"];
 for (const l of listes) for (const lang of ["fr", "en"]) await lire(`/${lang}/${l}`, maj);
+// Tier list (générale et par rang) et articles d’équipes, pour tools/dqm4_tiers.ts.
+for (const t of ["tier-list", ..."xsabcdefg".split("").map((r) => "tier-list/rank-" + r), "articles/best-teams", "articles/magic-burst-team"]) await lire(`/fr/${t}`, maj);
 const plan = await lire("/fr/sitemap.xml", maj);
 const pages = [...plan.matchAll(/<loc>[^<]*\/dragon-quest-monsters-the-withered-world(\/fr\/(?:monsters|talents)\/[^<]+)<\/loc>(?:<lastmod>([^<]+)<\/lastmod>)?/g)]
   .map((m) => ({ c: m[1], mod: m[2] ? Date.parse(m[2]) : NaN })).filter((p) => !/\/monsters\/(family|rank)\//.test(p.c));

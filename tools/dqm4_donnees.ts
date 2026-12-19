@@ -240,3 +240,4 @@ await Deno.writeTextFile(new URL("icones.json", DIR), JSON.stringify(icone));
 console.log(`monstres ${M.length}, attributs ${Object.keys(T).length}, compétences ${Object.keys(A).length}, objets ${Object.keys(I).length}, talents ${Object.keys(K).length}, lieux ${Object.keys(Pl).length}`);
 if (manques.length) console.log(`absents du cache (${manques.length}) : ${manques.slice(0, 15).join(", ")}${manques.length > 15 ? "…" : ""}`);
 void abFr;
+await import("./dqm4_tiers.ts"); // tier list, rôles et équipes → src/dqm4/tiers.json

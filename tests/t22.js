@@ -17,4 +17,9 @@ await p.click('#tab-tr');await p.fill('#tr-q','Zenzard');await p.waitForTimeout(
 const inp=p.locator('#tr-list input').first();await inp.fill('Zenzard corrigé');await inp.dispatchEvent('change');await p.waitForTimeout(200);
 await p.reload();await p.waitForTimeout(400);await p.fill('#q','Zenzard corrigé');await p.waitForTimeout(300);
 console.log('après correction',await p.locator('.mon .nm').first().textContent());
+await p.click("#tab-tier");await p.waitForSelector(".ti-row");
+const nTier=await p.locator("#ti-body .ti-m").count();await p.click("[data-tim=equipes]");const nEq=await p.locator("#ti-body .tl").count();
+if(nTier<20||nEq<5)throw new Error("tier list vide : "+nTier+" monstres, "+nEq+" équipes");
+console.log("tier list",nTier,"monstres,",nEq,"équipes");
+if(e.length)throw new Error(e.join(" | "));
 console.log(e);await b.close();})();

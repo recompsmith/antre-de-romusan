@@ -1,5 +1,6 @@
 import D from './data.json';
 import TRAD from './trad.json';
+import TIERS from './tiers.json';
 import './style.css';
 import { synchro } from '../commun/synchro.js';
 
@@ -384,16 +385,17 @@ ranksEl.addEventListener("click",function(e){var c=e.target.closest("[data-rank]
 
 /* ---- synthesis calculator ---- */
 var view="carnet",mode="fuse",showAllFuse=false,showAllCan=false;
-var vC=document.getElementById("view-carnet"),vS=document.getElementById("view-syn"),vT=document.getElementById("view-tips"),vL=document.getElementById("view-tal"),vR=document.getElementById("view-tr");
+var vC=document.getElementById("view-carnet"),vS=document.getElementById("view-syn"),vT=document.getElementById("view-tips"),vL=document.getElementById("view-tal"),vR=document.getElementById("view-tr"),vTi=document.getElementById("view-tier");
 var GENRE=/^(slime|dragon|beast|nature|material|demon|undead|boss)-(any|[a-z])$/;
 
 function showView(v){
-  view=v;vC.hidden=v!=="carnet";vS.hidden=v!=="syn";vT.hidden=v!=="tips";vL.hidden=v!=="tal";vR.hidden=v!=="tr";
-  ["carnet","syn","tal","tips","tr"].forEach(function(k){document.getElementById("tab-"+k).setAttribute("aria-selected",k===v?"true":"false")});
+  view=v;vC.hidden=v!=="carnet";vS.hidden=v!=="syn";vT.hidden=v!=="tips";vL.hidden=v!=="tal";vR.hidden=v!=="tr";vTi.hidden=v!=="tier";
+  ["carnet","syn","tal","tier","tips","tr"].forEach(function(k){document.getElementById("tab-"+k).setAttribute("aria-selected",k===v?"true":"false")});
   if(v==="syn")renderSyn();
   if(v==="tips"&&!tipsDone)buildTips();
   if(v==="tal")renderTal();
   if(v==="tr")renderTr();
+  if(v==="tier")renderTier();
 }
 
 /* ---- traduction ---- */
@@ -493,6 +495,52 @@ function goTo(id){
   document.getElementById("q").value=F.q;
   render();window.scrollTo({top:0,behavior:"smooth"});
 }
+/* ---- tier list (GameWith) ---- */
+var tiMode="enLigne",tiRang="S",tiRole="";
+var TI_MODES=[["enLigne","Combats en ligne"],["rangs","Par rang"],["histoire","Histoire"],["equipes","Équipes"]];
+var TI_ROLES=["Attaquant","Tank","Soutien","Malus"];
+function tiChip(id,info){
+  if(!byId[id])return "";
+  var h=!!own[id];
+  return '<button type="button" class="par ti-m'+(h?" have":"")+'" data-go="'+esc(id)+'">'+(h?'<span class="ck">✓ </span>':"")+sprite(id,32)+
+    '<span><b>'+esc(byId[id].n)+'</b>'+(info?'<small>'+esc(info)+'</small>':"")+'</span></button>';
+}
+function tiTiers(l){
+  var out=l.map(function(t){
+    var m=t.m.filter(function(x){return !tiRole||x.ro.indexOf(tiRole)===0});
+    if(!m.length)return "";
+    return '<div class="ti-row"><span class="ti-t ti-'+esc(t.t)+'">'+esc(t.t)+'</span><div class="mons">'+m.map(function(x){return tiChip(x.id,x.ro)}).join("")+'</div></div>';
+  }).join("");
+  return out||'<p class="none">Aucun monstre pour ce rôle.</p>';
+}
+function tiEquipe(e){
+  return '<article class="tl"><h3>'+esc(e.nom)+'</h3><div class="mons">'+e.m.map(function(x){
+    return x.id?tiChip(x.id,x.ro||(x.ta||[]).join(" · ")):'<span class="none">Emplacement libre</span>'}).join("")+'</div></article>';
+}
+function renderTier(){
+  document.getElementById("ti-modes").innerHTML=TI_MODES.map(function(m){return '<button type="button" class="chip" data-tim="'+m[0]+'" aria-pressed="'+(tiMode===m[0])+'">'+m[1]+'</button>'}).join("");
+  var f="";
+  if(tiMode==="rangs")f=RANKS.slice().reverse().map(function(r){return '<button type="button" class="chip" data-tir="'+r+'" aria-pressed="'+(tiRang===r)+'">Rang '+r+'</button>'}).join("");
+  if(tiMode==="enLigne"||tiMode==="rangs")f+='<span class="ti-sep">Rôle :</span>'+[""].concat(TI_ROLES).map(function(r){return '<button type="button" class="chip" data-tiro="'+r+'" aria-pressed="'+(tiRole===r)+'">'+(r||"Tous")+'</button>'}).join("");
+  document.getElementById("ti-filtres").innerHTML=f;
+  var b="";
+  if(tiMode==="enLigne")b='<p class="ti-intro">Classement des meilleurs monstres pour les combats en ligne.</p>'+tiTiers(TIERS.enLigne);
+  else if(tiMode==="rangs")b='<p class="ti-intro">Meilleurs monstres de rang '+tiRang+'.</p>'+tiTiers(TIERS.rangs[tiRang]||[]);
+  else if(tiMode==="histoire")b=TIERS.histoire.map(function(e){
+    return '<article class="tl"><h3>'+esc(e.nom)+(e.sous?'<span class="en">'+esc(e.sous)+'</span>':"")+'</h3>'+
+      e.groupes.map(function(g){return '<p class="ti-g">'+esc(g.nom)+' (talent à utiliser)</p><div class="mons">'+g.m.map(function(x){return tiChip(x.id,x.ta.join(" · "))}).join("")+'</div>'}).join("")+
+      e.equipes.map(function(q){return '<p class="ti-g">'+esc(q.nom)+' (rôle)</p><div class="mons">'+q.m.map(function(x){return tiChip(x.id,x.ro)}).join("")+'</div>'}).join("")+'</article>'}).join("");
+  else b='<p class="ti-intro">Exemples d’équipes avec les talents conseillés pour chaque monstre.</p>'+TIERS.equipes.map(tiEquipe).join("");
+  document.getElementById("ti-body").innerHTML=b;
+}
+vTi.addEventListener("click",function(e){
+  var g=e.target.closest("[data-go]");if(g){goTo(g.getAttribute("data-go"));return}
+  var b=e.target.closest("[data-tim],[data-tir],[data-tiro]");if(!b)return;
+  if(b.hasAttribute("data-tim"))tiMode=b.getAttribute("data-tim");
+  if(b.hasAttribute("data-tir"))tiRang=b.getAttribute("data-tir");
+  if(b.hasAttribute("data-tiro"))tiRole=b.getAttribute("data-tiro");
+  renderTier();
+});
 function sprite(id,size){return '<span class="sp" style="'+spStyle(id,size/75)+'"></span>'}
 function specOk(s,id){
   if(s===id)return true;
